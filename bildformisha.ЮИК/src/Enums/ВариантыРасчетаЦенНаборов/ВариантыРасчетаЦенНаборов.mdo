@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="70d32a16-8f9a-4912-9c2d-fc4ab519c969" extendedConfigurationObject="a9f357e7-d8a1-41d9-8e8c-998aba7763d9">
+  <producedTypes>
+    <refType typeId="dc821650-b2a4-4905-8c2b-6fcf81d4c474" valueTypeId="e2b33fed-8443-40cb-baca-cab8d3dc546b"/>
+    <listType typeId="5a0d53e0-668f-45e8-8c18-d47d96ad9eac" valueTypeId="d4c138b5-622f-4e7a-8f36-e31faf8f3009"/>
+    <managerType typeId="820c4a96-b5dc-48dc-9759-b489f05d1b4a" valueTypeId="d5648c2f-fb80-4bba-b57f-eea76ae597b8"/>
+  </producedTypes>
+  <name>ВариантыРасчетаЦенНаборов</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="23e736bc-bed5-4943-ad62-5956657da2e7" extendedConfigurationObject="3397ef23-61b6-4d41-9c81-5d406f66703f">
+    <name>ЦенаЗадаетсяЗаНаборРаспределяетсяПоЦенам</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="100aac36-c6e2-43ef-a9f3-e14557be87bf" extendedConfigurationObject="299a1f71-e30b-4908-8487-03a62b1c6d26">
+    <name>ЦенаЗадаетсяЗаНаборРаспределяетсяПоДолям</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

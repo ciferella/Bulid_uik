@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:WebService xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="739905de-41e6-496f-ba88-5173499d6b5e">
+  <name>ExchangeLogistics</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обмен 1С:Логистика Управление складом</value>
+  </synonym>
+  <namespace>http://uik.su/bild/logistics</namespace>
+  <xdtoPackages xsi:type="core:ReferenceValue">
+    <value>XDTOPackage.ЮИК_ExchangeLogistics</value>
+  </xdtoPackages>
+  <descriptorFileName>ExchangeLogistics.1cws</descriptorFileName>
+  <reuseSessions>Use</reuseSessions>
+  <sessionMaxAge>60</sessionMaxAge>
+  <operations uuid="e1180a95-7a55-44e0-90fc-0ad63f172a0c">
+    <name>CheckСonnect</name>
+    <synonym>
+      <key>ru</key>
+      <value>Check сonnect</value>
+    </synonym>
+    <xdtoReturningValueType>
+      <name>ResultReport</name>
+      <nsUri>http://uik.su/bild/logistics</nsUri>
+    </xdtoReturningValueType>
+    <nillable>true</nillable>
+    <procedureName>CheckСonnect</procedureName>
+    <dataLockControlMode>Managed</dataLockControlMode>
+  </operations>
+  <operations uuid="d249feb3-42d2-4540-8251-3bc90895ca31">
+    <name>GetData</name>
+    <synonym>
+      <key>ru</key>
+      <value>Get data</value>
+    </synonym>
+    <xdtoReturningValueType>
+      <name>Result</name>
+      <nsUri>http://uik.su/bild/logistics</nsUri>
+    </xdtoReturningValueType>
+    <nillable>true</nillable>
+    <procedureName>GetData</procedureName>
+    <dataLockControlMode>Managed</dataLockControlMode>
+    <parameters uuid="0e76d410-0117-4404-936d-430be6a0879f">
+      <name>Code</name>
+      <synonym>
+        <key>ru</key>
+        <value>Code</value>
+      </synonym>
+      <xdtoValueType>
+        <name>StringSimple</name>
+        <nsUri>http://uik.su/bild/logistics</nsUri>
+      </xdtoValueType>
+    </parameters>
+  </operations>
+  <operations uuid="7d337756-6ecb-4303-b910-82c5adde2ed0">
+    <name>GetDataResult</name>
+    <synonym>
+      <key>ru</key>
+      <value>Get data result</value>
+    </synonym>
+    <xdtoReturningValueType>
+      <name>string</name>
+      <nsUri>http://www.w3.org/2001/XMLSchema</nsUri>
+    </xdtoReturningValueType>
+    <nillable>true</nillable>
+    <procedureName>GetDataResult</procedureName>
+    <dataLockControlMode>Managed</dataLockControlMode>
+    <parameters uuid="ed7ef324-7b55-462e-9788-f7d3440278bf">
+      <name>Code</name>
+      <synonym>
+        <key>ru</key>
+        <value>Code</value>
+      </synonym>
+      <xdtoValueType>
+        <name>StringSimple</name>
+        <nsUri>http://uik.su/bild/logistics</nsUri>
+      </xdtoValueType>
+    </parameters>
+    <parameters uuid="93ad6ab4-ba99-461c-9eb2-2ea2e9ee6c5d">
+      <name>MessageNumber</name>
+      <synonym>
+        <key>ru</key>
+        <value>Message number</value>
+      </synonym>
+      <xdtoValueType>
+        <name>IntegerSimple</name>
+        <nsUri>http://uik.su/bild/logistics</nsUri>
+      </xdtoValueType>
+    </parameters>
+    <parameters uuid="09afe11c-19d9-46ac-9e64-8ccdb94d7222">
+      <name>Success</name>
+      <synonym>
+        <key>ru</key>
+        <value>Success</value>
+      </synonym>
+      <xdtoValueType>
+        <name>BooleanSimple</name>
+        <nsUri>http://uik.su/bild/logistics</nsUri>
+      </xdtoValueType>
+    </parameters>
+    <parameters uuid="92cdde55-9f65-4057-91ad-49fed3f10546">
+      <name>Message</name>
+      <synonym>
+        <key>ru</key>
+        <value>Message</value>
+      </synonym>
+      <xdtoValueType>
+        <name>StringSimple</name>
+        <nsUri>http://uik.su/bild/logistics</nsUri>
+      </xdtoValueType>
+      <nillable>true</nillable>
+    </parameters>
+  </operations>
+  <operations uuid="184ca1aa-4d88-4cad-9da7-9a49196403ce">
+    <name>LoadData</name>
+    <synonym>
+      <key>ru</key>
+      <value>Load data</value>
+    </synonym>
+    <xdtoReturningValueType>
+      <name>ResultReport</name>
+      <nsUri>http://uik.su/bild/logistics</nsUri>
+    </xdtoReturningValueType>
+    <procedureName>LoadData</procedureName>
+    <dataLockControlMode>Managed</dataLockControlMode>
+    <parameters uuid="ea7ad9f5-56e7-40e2-90a2-33747b1251d3">
+      <name>Code</name>
+      <synonym>
+        <key>ru</key>
+        <value>Code</value>
+      </synonym>
+      <xdtoValueType>
+        <name>StringSimple</name>
+        <nsUri>http://uik.su/bild/logistics</nsUri>
+      </xdtoValueType>
+      <nillable>true</nillable>
+    </parameters>
+    <parameters uuid="52ea8c74-35dd-4730-a5a7-ce5be3dce5db">
+      <name>Result</name>
+      <synonym>
+        <key>ru</key>
+        <value>Result</value>
+      </synonym>
+      <xdtoValueType>
+        <name>ResultWarehouse</name>
+        <nsUri>http://uik.su/bild/logistics</nsUri>
+      </xdtoValueType>
+      <nillable>true</nillable>
+    </parameters>
+  </operations>
+</mdclass:WebService>

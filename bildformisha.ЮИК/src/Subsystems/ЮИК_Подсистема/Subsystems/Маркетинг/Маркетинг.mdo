@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9318d38c-f3b7-4cae-8569-8439d322b721">
+  <name>Маркетинг</name>
+  <synonym>
+    <key>ru</key>
+    <value>Маркетинг</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Document.ЮИК_МаркетинговаяАкция</content>
+  <content>Enum.ЮИК_ВидыМаркетинговыхАкций</content>
+  <content>Catalog.ЮИК_Лейблы</content>
+  <content>InformationRegister.ЮИК_ДействиеМаркетинговыхАкций</content>
+  <content>InformationRegister.ЮИК_СогласованиеМаркетинговыхАкций</content>
+  <content>CommonPicture.ЮИК_СостоянияСогласования</content>
+  <content>Enum.ЮИК_СтатусыСогласованияМаркетинговыхАкций</content>
+  <content>Enum.ЮИК_ВидыМотивацииМаркетинговыхАкций</content>
+  <content>InformationRegister.ЮИК_МотивацияМаркетинговыхАкций</content>
+  <parentSubsystem>Subsystem.ЮИК_Подсистема</parentSubsystem>
+</mdclass:Subsystem>

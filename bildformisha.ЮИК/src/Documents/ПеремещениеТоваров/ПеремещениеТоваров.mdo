@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="89ae281a-6520-41b8-a83c-cbfc4a3666a3" extendedConfigurationObject="050b09a5-e36c-42b6-b337-cdddd2968bea">
+  <producedTypes>
+    <objectType typeId="22ac7609-f167-4a7f-bdf9-a4619e0be5bd" valueTypeId="2deee23d-64ed-4454-84cd-bbb63016a98a"/>
+    <refType typeId="0bf07241-d0f8-46dc-9ac0-7a01d4305986" valueTypeId="d76ed467-101c-48de-9b60-e34b6cbfda57"/>
+    <selectionType typeId="b69fff37-4f45-4c6a-bb2e-073552887755" valueTypeId="10fc0a16-1757-4547-960e-38431db8e8c6"/>
+    <listType typeId="5c9fc7c5-eecc-4a1d-b33f-cb2b47e0f17c" valueTypeId="907514b9-8d1e-46f2-a504-00fb29d9f3d6"/>
+    <managerType typeId="0bcb3402-3f8e-4df5-ac90-3a1a339d5b14" valueTypeId="ee9dd24e-802f-43e8-9c00-fc797b677a66"/>
+  </producedTypes>
+  <name>ПеремещениеТоваров</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <managerModule>Extended</managerModule>
+  </extension>
+  <attributes uuid="54905b82-85e6-40e9-8a3e-2a6e2c29239e">
+    <name>ЮИК_Логистика_УчаствуетВОбмене1СЛогистика</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обмен 1С:Логистика</value>
+    </synonym>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <synonym>Extended</synonym>
+      <choiceForm>Extended</choiceForm>
+    </extension>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:BooleanValue">
+      <value>true</value>
+    </fillValue>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="2c57c33a-8c29-4885-9f57-2027c0a432f5" extendedConfigurationObject="b096d06b-22d3-4e4b-8913-133150dbe373">
+    <name>ФормаДокумента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Document>

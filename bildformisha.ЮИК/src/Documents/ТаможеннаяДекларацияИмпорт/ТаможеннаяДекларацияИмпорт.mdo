@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="5c9ee4e3-943a-4001-a6c0-f360e27041a1" extendedConfigurationObject="9ca75ff4-fa62-49dd-9655-4570cc73fdd9">
+  <producedTypes>
+    <objectType typeId="ad7ab9e3-7d06-4260-8048-a5e876a23dd2" valueTypeId="f6f26654-2f4d-4695-a3b3-b69f9fe622a8"/>
+    <refType typeId="755508a4-6abd-4f8f-bddd-5d8afdf39921" valueTypeId="2646a7fc-7ee2-49a8-bec7-264aced82709"/>
+    <selectionType typeId="79fa2d90-d819-46c0-a8e1-89fd266aabf9" valueTypeId="1b9a354f-2f01-4b3f-9518-38e5525091d5"/>
+    <listType typeId="b8a9b4b6-7299-4d5a-9f1d-61edbe62a9b8" valueTypeId="b1850b96-e0ed-4502-a184-5e64a93458a6"/>
+    <managerType typeId="37628307-2c4f-4c8a-9283-56234bf639e0" valueTypeId="8c85ed77-b801-4d12-b00e-681f4bb5a2b4"/>
+  </producedTypes>
+  <name>ТаможеннаяДекларацияИмпорт</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <objectModule>Extended</objectModule>
+  </extension>
+  <forms uuid="343e6ec3-27dc-4225-9059-3eaee389375b" extendedConfigurationObject="9583b575-7f59-4fae-b090-eed258090c1e">
+    <name>ФормаДокумента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Document>

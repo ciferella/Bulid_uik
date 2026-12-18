@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="d82c7a72-daeb-4ebf-bac1-73b09b8fdaf0" extendedConfigurationObject="3d832226-d2ca-4c79-b910-f8e82d7c328d">
+  <producedTypes>
+    <selectionType typeId="ed44dea9-e7ba-4339-af69-0ed88ca72421" valueTypeId="1c58ef22-1331-41d6-b20c-4f40664ad85e"/>
+    <listType typeId="b16cfe38-c0e6-4e21-a529-69048f51e3af" valueTypeId="13272def-dd71-42e8-9f09-456e7a649683"/>
+    <managerType typeId="19a65914-ee33-4c47-80ec-510b3ed64cc4" valueTypeId="3e081367-83eb-4c1f-b745-fd36545588fa"/>
+    <recordSetType typeId="d6115b2c-d935-4db7-98ad-698f2e7f7442" valueTypeId="94a9d27f-4ea2-4317-8520-bc42f345488f"/>
+    <recordKeyType typeId="07401af0-f17a-49f4-b6ef-cdff54dfd5d2" valueTypeId="130509fe-ae12-4fa5-8e65-01ad9c3af5b3"/>
+    <recordType typeId="c5b4d0e7-8604-47c3-8357-3becb3ad0a83" valueTypeId="15604bf6-c688-4c60-a7d5-025a678c0a32"/>
+  </producedTypes>
+  <name>ПартииПрочихРасходов</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:AccumulationRegisterExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <registerType>Checked</registerType>
+  </extension>
+</mdclass:AccumulationRegister>

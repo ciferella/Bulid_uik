@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="972fe99b-e592-4c84-a2ed-7feaa680351a" extendedConfigurationObject="8eac9a31-ed8b-4965-85f9-086b89e1764b">
+  <producedTypes>
+    <objectType typeId="ddea8271-1734-460b-b6d1-01bb9b6d942c" valueTypeId="bc4e6c61-7fef-48d7-bb02-fb18f88ab4dc"/>
+    <refType typeId="d3b4c0a3-2995-4102-a5a5-f283df4fc86f" valueTypeId="615af49d-d0d6-4074-ab64-5cb56a9e0505"/>
+    <selectionType typeId="665f9307-7eaf-4cbe-a99c-79bbc8c6b683" valueTypeId="ee850292-ffe3-428c-a4b2-15d49fa1f44d"/>
+    <listType typeId="095f5284-1b8c-4002-8181-1ff59b7d84ab" valueTypeId="a3fb5595-cb47-4172-ad93-68711921b5be"/>
+    <managerType typeId="4306e8c7-0235-4814-b917-923cd5e50136" valueTypeId="93b726b0-b359-4c9d-99f9-0a59ce65ae99"/>
+  </producedTypes>
+  <name>РеализацияТоваровУслуг</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <objectModule>Extended</objectModule>
+  </extension>
+  <attributes uuid="30e091d1-cffc-42b4-9f5f-e9df79a49c01">
+    <name>ЮИК_Логистика_УчаствуетВОбмене1СЛогистика</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обмен 1С:Логистика</value>
+    </synonym>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <synonym>Extended</synonym>
+      <choiceForm>Extended</choiceForm>
+    </extension>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:BooleanValue">
+      <value>true</value>
+    </fillValue>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="7f3ddcc9-fcd6-4ea7-9cfc-9af7524cedfb">
+    <name>ЮИК_ВозвратТоваров</name>
+    <synonym>
+      <key>ru</key>
+      <value>ЮИК возврат товаров</value>
+    </synonym>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <synonym>Extended</synonym>
+      <choiceForm>Extended</choiceForm>
+    </extension>
+    <type>
+      <types>DocumentRef.ВозвратТоваровОтКлиента</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="5d3c5e3e-ae5a-49b0-a333-4a103b292b79" extendedConfigurationObject="7ab41590-caae-4a1c-b94a-51c1e4c36a9c">
+    <name>ФормаДокумента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+  <forms uuid="6c74e403-268e-45f7-93bd-cfe90e139d17" extendedConfigurationObject="ea874d7d-43f9-4ea4-ba0e-7665b700a40f">
+    <name>ФормаВыбора</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Document>

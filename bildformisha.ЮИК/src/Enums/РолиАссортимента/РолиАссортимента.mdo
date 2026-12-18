@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="12f9ff00-2c55-42c5-9eea-2850e246c0e2" extendedConfigurationObject="49bd7895-0477-4e6d-9237-25c4a2944fc1">
+  <producedTypes>
+    <refType typeId="90e0c681-7619-425b-8909-493595209639" valueTypeId="869a97b4-95de-4b8b-b271-53f8092e5da1"/>
+    <listType typeId="9103fae9-5c45-4646-830f-c53c92b9e2ca" valueTypeId="169e65ec-d1a8-4aab-b5c0-215256929b63"/>
+    <managerType typeId="74696ac7-6fab-423f-9649-109305ea6908" valueTypeId="3461845a-2a56-4bb8-896b-e251f817ead9"/>
+  </producedTypes>
+  <name>РолиАссортимента</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Enum>

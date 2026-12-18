@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="44ed2a3c-0473-4a21-be15-aafc1cc303ec" extendedConfigurationObject="5e0d9dd9-464c-4fa3-984a-2a2da8517f38">
+  <producedTypes>
+    <objectType typeId="9325c4ad-0825-4793-8278-b62c53c017cf" valueTypeId="9739f589-9cec-4715-961f-3036fb0a38e6"/>
+    <refType typeId="bed0aa65-9098-4109-953b-1139e391a831" valueTypeId="2a9b21c1-61fa-4dba-87f1-07a8f6e82c09"/>
+    <selectionType typeId="a3afa036-a1e3-44a8-ba55-f1af1ab20cb3" valueTypeId="c25a31b3-016f-411d-9fb1-3b1a9370c4d1"/>
+    <listType typeId="6c587236-4bab-4a05-aa8e-481557c9a27b" valueTypeId="9a7bafaf-65d7-447d-9fc1-d39353fd9553"/>
+    <managerType typeId="5a404b8c-dddf-49c0-9348-f8ed4857be7f" valueTypeId="eb470a1c-3378-405e-9ada-c6acd2395606"/>
+  </producedTypes>
+  <name>ПриобретениеТоваровУслуг</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <managerModule>Extended</managerModule>
+  </extension>
+  <attributes uuid="9d5a4612-abdc-4474-8aec-d7725a7d6e90">
+    <name>ЮИК_КурсЗнаменатель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Кратность знаменатель</value>
+    </synonym>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <synonym>Extended</synonym>
+      <choiceForm>Extended</choiceForm>
+    </extension>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <scale>4</scale>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="6f34eb81-baee-434f-81cc-aed01fb8e6bc">
+    <name>ЮИК_КурсЧислитель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Курс числитель</value>
+    </synonym>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <synonym>Extended</synonym>
+      <choiceForm>Extended</choiceForm>
+    </extension>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <scale>4</scale>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="1971c922-73a3-4c51-aaa9-d44d13bf0eff">
+    <name>ЮИК_ПровестиБезЗаказа</name>
+    <synonym>
+      <key>ru</key>
+      <value>Провести документ без заказа поставщику</value>
+    </synonym>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <synonym>Extended</synonym>
+      <choiceForm>Extended</choiceForm>
+    </extension>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="b4fbd1b3-2f6d-4af0-ab00-187b4d9b040e">
+    <name>ЮИК_СпособРасчетаЗначенияКурсаВалюты</name>
+    <synonym>
+      <key>ru</key>
+      <value>Способ расчета курса валюты</value>
+    </synonym>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <synonym>Extended</synonym>
+      <choiceForm>Extended</choiceForm>
+    </extension>
+    <type>
+      <types>EnumRef.ЮИК_СпособыРасчетаКурсаВалютыВДокументах</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="6c8b3bb9-1bcc-4eec-b06a-fd5631f22b04" extendedConfigurationObject="b03fd7d0-fb4d-4a94-abe6-5aeb9b53d5ab">
+    <name>ФормаСписка</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+  <forms uuid="55850ec3-c94f-48b8-888e-9e173b71bbfe" extendedConfigurationObject="722c2de4-8735-450a-a358-569415c93a9b">
+    <name>ФормаДокумента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+  <tabularSections uuid="5b2400d5-1467-4730-87b3-89e606779a67" extendedConfigurationObject="941aa10e-3657-48ec-8f9d-92e38e90ecbf">
+    <producedTypes>
+      <objectType typeId="38321c8a-1a47-4a41-9e4b-fb69485e12bf" valueTypeId="b59c0189-a4d8-42a3-9ca4-c649e51192b4"/>
+      <rowType typeId="3fc0fba4-db04-4a6b-ad91-4dc952de7051" valueTypeId="2f3dd94c-a94b-4899-b5c6-b4f76110dfd6"/>
+    </producedTypes>
+    <name>Товары</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+    <attributes uuid="117beadd-0ea5-44e4-9255-8b314bb70c69">
+      <name>ЮИК_БухгалтерскоеНаименованиеНоменклатуры</name>
+      <synonym>
+        <key>ru</key>
+        <value>Бухгалтерское наименование номенклатуры</value>
+      </synonym>
+      <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+        <synonym>Extended</synonym>
+        <choiceForm>Extended</choiceForm>
+      </extension>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>150</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+</mdclass:Document>

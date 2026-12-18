@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="597a02a3-c29c-49c1-b08b-9ea153b2d8bc">
+  <name>ЮИК_ОрдераНаТовары_ПриУстановкеНовогоНомера</name>
+  <synonym>
+    <key>ru</key>
+    <value>При установке нового номера</value>
+  </synonym>
+  <source>
+    <types>DocumentObject.РасходныйОрдерНаТовары</types>
+    <types>DocumentObject.ПриходныйОрдерНаТовары</types>
+  </source>
+  <event>OnSetNewNumber</event>
+  <handler>CommonModule.ЮИК_ОрдераНаТоварыВызовСервера.ПодпискаНаСобытие_ПриУстановкеНовогоНомера</handler>
+</mdclass:EventSubscription>

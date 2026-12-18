@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f6f586a2-60f4-4bd8-8392-4eda97727de5">
+  <producedTypes>
+    <selectionType typeId="92ecdd09-7501-447c-9ee7-68a78e9483e2" valueTypeId="1356a08e-88d8-43b6-8d09-efcdf57f9003"/>
+    <listType typeId="6f49706b-724e-40fb-bde2-0275042a331f" valueTypeId="b48b1b28-9e4d-4a42-9a59-fe8788a16dff"/>
+    <managerType typeId="a0f859e2-285a-4929-ab1f-2c841f94b899" valueTypeId="deec6573-76b5-45aa-b1e8-1db7036d0f61"/>
+    <recordSetType typeId="c9378d3a-6f1e-4795-b0aa-0653913719dd" valueTypeId="7ad37d5a-838b-4450-ab7f-94eb77b80079"/>
+    <recordKeyType typeId="82daffb5-84fd-42e1-86d5-742adb9ee032" valueTypeId="09d8c337-48be-422b-a355-e63c59ad9a8b"/>
+    <recordType typeId="a410d880-76a4-4b0c-b50c-0e3cffc26c7d" valueTypeId="fcf6d73b-3ef7-4178-a211-f62e1020b446"/>
+    <recordManagerType typeId="3f8177fc-8c6d-4b47-9a5a-25e00088eeab" valueTypeId="5acc8ba5-924a-4ac4-ace1-66ef375386cb"/>
+  </producedTypes>
+  <name>ЮИК_МотивацияМаркетинговыхАкций</name>
+  <synonym>
+    <key>ru</key>
+    <value>Мотивация маркетинговых акций</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <writeMode>RecorderSubordinate</writeMode>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="be551901-cf0e-49cd-97f5-ec3935537223">
+    <name>ВидМотивации</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид мотивации</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ЮИК_ВидыМотивацииМаркетинговыхАкций</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="ad49d95b-b36c-41aa-a390-407155503ad4">
+    <name>ЗначениеМотивации</name>
+    <synonym>
+      <key>ru</key>
+      <value>Значение мотивации</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="6aa84a5c-ed19-48e7-a5f6-b01fac4ee6ed">
+    <name>Номенклатура</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номенклатура</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Номенклатура</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="8ad0e18e-6a47-4ab1-b735-f435bf9a8bc7">
+    <name>НачалоДействия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Начало действия</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="162153b7-6d31-4afc-ac1e-fc502e8ed5f1">
+    <name>ОкончаниеДействия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Окончание действия</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

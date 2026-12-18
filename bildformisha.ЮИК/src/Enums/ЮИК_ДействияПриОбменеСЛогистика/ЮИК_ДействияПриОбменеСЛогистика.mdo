@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="fafbcf6c-7c70-4de6-9f17-ccf08c1f5ec4">
+  <producedTypes>
+    <refType typeId="60748e39-10f8-42bf-948f-c9411f3ebe05" valueTypeId="fefa4085-b213-4d4e-9132-73f5e84b59b1"/>
+    <listType typeId="1c86fcf8-9749-4302-a5d9-75278ecd3ed1" valueTypeId="06e6f55d-3dcd-4de5-a36d-8805df45786d"/>
+    <managerType typeId="0456d5db-0838-454e-b13b-e0259627331e" valueTypeId="f4192bdb-345c-498d-abd8-b09524ccb2e5"/>
+  </producedTypes>
+  <name>ЮИК_ДействияПриОбменеСЛогистика</name>
+  <synonym>
+    <key>ru</key>
+    <value>Действия при обмене с 1С:Логистика</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="a36dbdd2-40cd-4b4f-b233-48e5580d99cd">
+    <name>ВыгрузкаДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выгрузка данных</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="f5e0e84e-8b2a-42eb-b474-e64b500197f4">
+    <name>ЗагрузкаДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Загрузка данных</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

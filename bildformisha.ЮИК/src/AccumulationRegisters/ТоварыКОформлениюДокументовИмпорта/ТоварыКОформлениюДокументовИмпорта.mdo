@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="9b05586e-681d-46ea-b6ce-14232f0f7627" extendedConfigurationObject="d30a836f-d182-4f4f-a1d1-96b39ec1be46">
+  <producedTypes>
+    <selectionType typeId="aa70ce69-bdd1-4c35-ab43-607ea6f6c70e" valueTypeId="6d9e8a64-ffc1-4d3f-bff4-541dd3d51ebf"/>
+    <listType typeId="b683d04e-21dd-44d1-aae5-c47d0583df90" valueTypeId="e748b535-0eb6-47c6-9aaa-f6f8fa3c493d"/>
+    <managerType typeId="5551d24c-cdb7-4dd0-a63a-00444b4d7e88" valueTypeId="cb8fb49a-4058-42f6-b6f8-590cff5ffaf8"/>
+    <recordSetType typeId="b012efdd-7f21-462e-8acf-4c65223bfd85" valueTypeId="94d16f26-e22c-4945-b5c3-21936fb134ed"/>
+    <recordKeyType typeId="a66f3382-71ed-498a-bda7-1a961fbef980" valueTypeId="2a0ba65b-b0fb-45c4-974b-95de56e83d5b"/>
+    <recordType typeId="e10cb1b2-6aac-467d-927c-9c7398681677" valueTypeId="1da9b3a2-5c49-4b2d-ad71-f8fdd08ff229"/>
+  </producedTypes>
+  <name>ТоварыКОформлениюДокументовИмпорта</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:AccumulationRegisterExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <registerType>Checked</registerType>
+  </extension>
+  <forms uuid="8cc74911-6106-44d8-a9d1-2e9aa8bd4b6e" extendedConfigurationObject="d4b917b5-159b-4cda-8ca5-05d576d9461e">
+    <name>ПодборПоОстаткам</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:AccumulationRegister>

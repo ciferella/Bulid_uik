@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="a34a44af-8a5a-4760-a071-3fc066c92046" extendedConfigurationObject="e6e2f63a-efcd-4e45-94e8-6eb494a2464d">
+  <producedTypes>
+    <objectType typeId="233d8970-5741-47a1-84f5-2a01d0e0893c" valueTypeId="64177367-4ae2-4529-a04a-32909adfab4e"/>
+    <refType typeId="d7f8b9e0-31a7-4912-af19-098e782841aa" valueTypeId="795ee12d-b35d-4aa5-b2e9-31dc6256b50c"/>
+    <selectionType typeId="ecc2cdee-b07d-48a9-ac48-8e5fb54ff180" valueTypeId="686903a2-e260-4a79-9dd5-fb13b7179fc7"/>
+    <listType typeId="a6cfec6b-4a7d-4b68-b615-2ea76b84578f" valueTypeId="c6bf0ad2-3698-4cce-9014-5160b1afe8ac"/>
+    <managerType typeId="5b6f258f-62f0-4958-85cc-ae6b827c32aa" valueTypeId="3dc6c400-531f-4837-b1ec-5178899b9b37"/>
+  </producedTypes>
+  <name>ФорматыМагазинов</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

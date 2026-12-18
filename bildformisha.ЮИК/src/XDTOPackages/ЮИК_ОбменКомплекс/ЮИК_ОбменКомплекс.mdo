@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:XDTOPackage xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="41e80cf3-b6c9-4a2a-9dd2-434481c607f2">
+  <name>ЮИК_ОбменКомплекс</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обмен 1С 7.7</value>
+  </synonym>
+  <namespace>http://uik.su/bild/seven</namespace>
+</mdclass:XDTOPackage>

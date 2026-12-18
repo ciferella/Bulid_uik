@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="77e71b7b-058e-401d-9202-6b72731fb3c2">
+  <name>ЮИК_ИзменениеДополнительныхПараметров</name>
+  <synonym>
+    <key>ru</key>
+    <value>Изменение дополнительных параметров (ЮИК)</value>
+  </synonym>
+</mdclass:Role>

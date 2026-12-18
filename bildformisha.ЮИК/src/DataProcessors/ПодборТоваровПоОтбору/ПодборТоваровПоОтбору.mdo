@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="3ecf521b-81a7-48da-ae07-c77376a5ff8a" extendedConfigurationObject="aca34827-b080-4117-9d9b-4d114be34e4b">
+  <producedTypes>
+    <objectType typeId="c8708f40-8d95-4155-81fa-bb37a767a924" valueTypeId="55fa7488-6065-4617-b1c8-dac5803ae96f"/>
+    <managerType typeId="3761f688-e694-4439-b862-38045e341c4a" valueTypeId="a4b05db1-a05e-4735-a888-200c4f3edf6b"/>
+  </producedTypes>
+  <name>ПодборТоваровПоОтбору</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DataProcessorExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <managerModule>Extended</managerModule>
+  </extension>
+  <forms uuid="8ea1c4a8-b26d-4aee-b705-039cf48ec562" extendedConfigurationObject="6e073f8f-c918-49fd-a975-48146d6f6d2f">
+    <name>Форма</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+  <templates uuid="d012349e-9a5b-4d78-ae5b-5fad93649ed4">
+    <name>ЮИК_Макет2_5</name>
+    <synonym>
+      <key>ru</key>
+      <value>Макет 2.5</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:DataProcessor>

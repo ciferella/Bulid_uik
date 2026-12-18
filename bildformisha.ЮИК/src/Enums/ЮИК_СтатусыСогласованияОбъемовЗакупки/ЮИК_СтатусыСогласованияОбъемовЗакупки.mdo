@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d3f8275f-6312-4cf7-b4aa-02795e938475">
+  <producedTypes>
+    <refType typeId="cea05bbf-09af-4454-8127-18e364c93fd3" valueTypeId="fbe01831-678b-4c82-ac25-04a41e6fc996"/>
+    <listType typeId="7a5b5d85-60fa-4bf6-b6af-84c76546243c" valueTypeId="3e811e6f-112f-467c-b106-2681a488f57d"/>
+    <managerType typeId="9c2fc28d-0fe8-4990-8b76-3a277b3907ff" valueTypeId="056e36c5-ed63-4ea4-9116-9209fe68d74d"/>
+  </producedTypes>
+  <name>ЮИК_СтатусыСогласованияОбъемовЗакупки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статусы согласования объемов закупки</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="d12beee3-c8f8-4eed-a5af-25c5bfb5e441">
+    <name>Подготовлен</name>
+    <synonym>
+      <key>ru</key>
+      <value>Подготовлен</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="4096408b-9821-4fde-97a5-3631cadcb112">
+    <name>НаСогласовании</name>
+    <synonym>
+      <key>ru</key>
+      <value>На согласовании в отделе продаж</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="f86aa14e-2682-4cb0-889e-1c911e4d51f3">
+    <name>СогласованОтделомПродаж</name>
+    <synonym>
+      <key>ru</key>
+      <value>Согласован отделом продаж</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="d419e961-a4fd-4890-953a-98c097082c23">
+    <name>СогласованОтделомЗакупок</name>
+    <synonym>
+      <key>ru</key>
+      <value>Согласован отделом закупок</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

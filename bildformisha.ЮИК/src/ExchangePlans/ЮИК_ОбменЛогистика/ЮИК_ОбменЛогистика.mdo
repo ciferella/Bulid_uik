@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ExchangePlan xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="35da83a4-59cd-4465-b5b4-c1e908486fa3" thisNode="78adc84e-5333-41d6-a614-9a0db5155cea">
+  <producedTypes>
+    <objectType typeId="9cfa9617-c5a6-44f0-812f-6d6b5ae5dc41" valueTypeId="8455d7d6-1a09-4b17-9928-626e1b9ee907"/>
+    <refType typeId="d2788388-0770-439b-b1b4-b2d860abe115" valueTypeId="f0ba15fe-8b24-4080-a756-1cac69ba5e62"/>
+    <selectionType typeId="fd6b67ec-ea65-4447-9787-098ee252d0ff" valueTypeId="6f061620-0a24-4bab-9794-8e126e42b59a"/>
+    <listType typeId="ece688b3-45da-4285-be8e-0acf75d0fdf3" valueTypeId="0505c2cc-1b6e-4894-b9b3-5d37954d1d4c"/>
+    <managerType typeId="998cef1c-5e55-423b-8ddd-80037a200087" valueTypeId="8a5e395c-cbc3-437e-a78e-589cb7a9eb84"/>
+  </producedTypes>
+  <name>ЮИК_ОбменЛогистика</name>
+  <synonym>
+    <key>ru</key>
+    <value>Синхронизация данных 1С:Логистика</value>
+  </synonym>
+  <comment>Синхронизация данных 1С:Логистика</comment>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>ExchangePlan.ЮИК_ОбменЛогистика.StandardAttribute.Description</inputByString>
+  <inputByString>ExchangePlan.ЮИК_ОбменЛогистика.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>ThisNode</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>ReceivedNo</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>SentNo</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>DeletionMark</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Description</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Code</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <createOnInput>DontUse</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Синхронизация данных 1С:Логистика</value>
+  </objectPresentation>
+  <extendedObjectPresentation>
+    <key>ru</key>
+    <value>Синхронизация данных 1С:Логистика</value>
+  </extendedObjectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Синхронизация данных 1С:Логистика</value>
+  </listPresentation>
+  <extendedListPresentation>
+    <key>ru</key>
+    <value>Синхронизация данных 1С:Логистика</value>
+  </extendedListPresentation>
+  <codeLength>3</codeLength>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <descriptionLength>150</descriptionLength>
+  <content>
+    <mdObject>Catalog.Номенклатура</mdObject>
+  </content>
+  <content>
+    <mdObject>Catalog.Склады</mdObject>
+  </content>
+  <content>
+    <mdObject>Document.РасходныйОрдерНаТовары</mdObject>
+  </content>
+  <content>
+    <mdObject>Catalog.Контрагенты</mdObject>
+  </content>
+  <content>
+    <mdObject>Catalog.Производители</mdObject>
+  </content>
+  <content>
+    <mdObject>Catalog.Организации</mdObject>
+  </content>
+  <content>
+    <mdObject>Document.ПриходныйОрдерНаТовары</mdObject>
+  </content>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>ExchangePlan.ЮИК_ОбменЛогистика.Form.ФормаУзла</defaultObjectForm>
+  <defaultListForm>ExchangePlan.ЮИК_ОбменЛогистика.Form.ФормаСписка</defaultListForm>
+  <attributes uuid="af771271-1590-4217-8337-c4b986e2c806">
+    <name>АвтоматическаяРегистрацияИзменений</name>
+    <synonym>
+      <key>ru</key>
+      <value>Автоматическая регистрация изменений</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="2c1ba3a1-4373-4220-9fab-2a99fd181fe5">
+    <name>Загружать_ПриходныйОрдерНаТовары</name>
+    <synonym>
+      <key>ru</key>
+      <value>Загружать документы &quot;Приходный ордер на товары&quot;</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="262d60bb-0c6e-461c-837d-9fcea7ba18ff">
+    <name>Загружать_РасходныйОрдерНаТовары</name>
+    <synonym>
+      <key>ru</key>
+      <value>Загружать документы &quot;Расходный ордер на товары&quot;</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="5e345888-51fb-44e1-b0c1-1bc73a22d890">
+    <name>ИспользоватьОбменДанными</name>
+    <synonym>
+      <key>ru</key>
+      <value>Использовать обмен данными</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="14cb0f44-2f0f-4f59-b8af-66b432487901">
+    <name>ПрефиксУзлаОбмена</name>
+    <synonym>
+      <key>ru</key>
+      <value>Префикс узла обмена</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>2</length>
+        <fixed>true</fixed>
+      </stringQualifiers>
+    </type>
+    <mask>XX</mask>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:StringValue">
+      <value>  </value>
+    </fillValue>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="68c92920-a2f0-4b06-b6c6-977888124ac2">
+    <name>РегистрироватьИзменения_Контрагенты</name>
+    <synonym>
+      <key>ru</key>
+      <value>Регистрировать изменения справочника &quot;Контрагенты&quot;</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="8cff30ce-cff4-446f-9ddf-bccea4d52af6">
+    <name>РегистрироватьИзменения_Номенклатура</name>
+    <synonym>
+      <key>ru</key>
+      <value>Регистрировать изменения справочника &quot;Номенклатура&quot;</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="7a7b941d-5d06-482e-9116-acbc426b4438">
+    <name>РегистрироватьИзменения_Организации</name>
+    <synonym>
+      <key>ru</key>
+      <value>Регистрировать изменения справочника &quot;Организации&quot;</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="dfea25c4-8dd4-4936-8d03-1d29b8c8ee20">
+    <name>РегистрироватьИзменения_ПриходныйОрдерНаТовары</name>
+    <synonym>
+      <key>ru</key>
+      <value>Регистрировать изменения документа &quot;Приходный ордер на товары&quot;</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="d4695667-61c1-400b-9d6e-498b68afe4ee">
+    <name>РегистрироватьИзменения_Производители</name>
+    <synonym>
+      <key>ru</key>
+      <value>Регистрировать изменения справочника &quot;Производители&quot;</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="b4ff4a49-9ef0-49d3-a130-0a12a7c5968d">
+    <name>РегистрироватьИзменения_РасходныйОрдерНаТовары</name>
+    <synonym>
+      <key>ru</key>
+      <value>Регистрировать изменения документа &quot;Расходный ордер на товары&quot;</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="38025297-b90a-4f52-b592-9eccdf844e98">
+    <name>РегистрироватьИзменения_СборкаТоваров</name>
+    <synonym>
+      <key>ru</key>
+      <value>Регистрировать изменения документа &quot;Сборка товаров&quot;</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="cc196d07-2272-45aa-bd16-46752749ff03">
+    <name>РегистрироватьИзменения_Склады</name>
+    <synonym>
+      <key>ru</key>
+      <value>Регистрировать изменения справочника &quot;Склады&quot;</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="d3f9f4bf-772a-4ca0-a293-5edd880d3029">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="7ee04ce4-d95b-4b2f-b9cb-e89f3b7a6cd5">
+    <name>ФормаУзла</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма узла</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:ExchangePlan>

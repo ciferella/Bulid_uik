@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6e27e657-2acd-405b-a89a-783971629063">
+  <name>Закупки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Закупки</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>InformationRegister.ЮИК_СтрокиСогласованиеОбъемовЗакупки</content>
+  <content>InformationRegister.ЮИК_СтатусыСогласованияОбъемовЗакупки</content>
+  <content>Enum.ЮИК_СпособыРасчетаКурсаВалютыВДокументах</content>
+  <content>Catalog.НоменклатураКонтрагентов</content>
+  <parentSubsystem>Subsystem.ЮИК_Подсистема</parentSubsystem>
+</mdclass:Subsystem>

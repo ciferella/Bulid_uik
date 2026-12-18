@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f7af5eda-36be-4ea8-9816-167f1d7a1976">
+  <name>ЮИК_РуководительОтделаЗакупок</name>
+  <synonym>
+    <key>ru</key>
+    <value>Руководитель отдела закупок (ЮИК)</value>
+  </synonym>
+</mdclass:Role>

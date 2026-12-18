@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="dc6b9d75-2555-4bf6-9d33-10e4b7a09224" extendedConfigurationObject="877a04b6-4c0b-4715-b826-6ac77909e040">
+  <producedTypes>
+    <objectType typeId="a936e537-02c0-4717-8cab-012e2cf56482" valueTypeId="a7036ea2-ded2-4b1f-b125-f52660c268e6"/>
+    <refType typeId="a6788bde-b516-4752-8b52-688d9439df6a" valueTypeId="b51d47ac-5809-44a8-9ca5-c133968b5a41"/>
+    <selectionType typeId="933edce5-8033-403b-9e5e-40ee660dcc76" valueTypeId="b161d0d5-43aa-4a0d-9144-fef67098ec04"/>
+    <listType typeId="efd87cdf-a01c-4249-93f2-6ac1738d03ce" valueTypeId="438179d8-2286-4ed4-8722-48776de24d35"/>
+    <managerType typeId="0c26fc65-6857-4533-9681-74bbc5b88a55" valueTypeId="8e4de6df-9e6a-4dbf-a162-45629bb73ebf"/>
+  </producedTypes>
+  <name>КонтактныеЛицаПартнеров</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

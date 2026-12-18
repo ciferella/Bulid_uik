@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="ed715cbf-7895-4e35-9d49-72c734420122" extendedConfigurationObject="66c3293d-14ec-4a51-8b6b-ac5b70921345">
+  <producedTypes>
+    <objectType typeId="f566560a-9e05-4553-a3e4-c868c0719b95" valueTypeId="3890cb1d-52fd-407e-8418-bc9de4850e43"/>
+    <refType typeId="fac0d998-ed39-47d7-bd9f-3f4abd1679f6" valueTypeId="dcc7010e-f2fc-4d37-8402-3ada9fc2f990"/>
+    <selectionType typeId="d0e982a7-f555-44d2-8da7-5f40acfabe7a" valueTypeId="0c4b4405-aad2-493a-914d-43a65135d4ec"/>
+    <listType typeId="74ef00e9-b02d-415e-a47c-3eb0115f4bdb" valueTypeId="0a8744d0-8158-47f1-bd0e-30747fe197df"/>
+    <managerType typeId="1e94c00f-868a-4a46-adb0-6884644507d5" valueTypeId="9b7453ba-2399-45ee-bd82-707ac264986a"/>
+  </producedTypes>
+  <name>ВводОстатковТоваров</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <objectModule>Extended</objectModule>
+  </extension>
+</mdclass:Document>

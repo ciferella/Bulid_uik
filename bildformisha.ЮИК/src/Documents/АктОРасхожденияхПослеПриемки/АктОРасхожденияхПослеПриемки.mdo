@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="e3d83645-3ae0-47c7-9656-5d4dc2e5bf35" extendedConfigurationObject="0104e4a2-fd60-4ede-ba84-063607d4d8a3">
+  <producedTypes>
+    <objectType typeId="5a3dfde2-301c-4c0d-8284-461ae51d9483" valueTypeId="afd99750-72be-4efb-ba9d-fa35a5258762"/>
+    <refType typeId="f1176b44-770c-4f71-8e83-5e6f5cffe40e" valueTypeId="a0ec10ec-5ec0-4a14-a56e-464c95211acd"/>
+    <selectionType typeId="d9966a7a-aab6-4a87-b92c-0fa1d718a466" valueTypeId="151924d3-e7f8-4368-8d83-220e65b500a6"/>
+    <listType typeId="bc1d70b9-807b-4a34-a43c-2748b542a60e" valueTypeId="d03072df-f050-48e5-a023-23be754cf81c"/>
+    <managerType typeId="cb25cd79-7ad6-4869-a791-8c4a3abe6a69" valueTypeId="788bd19c-43d7-4aae-800e-9930911af1a6"/>
+  </producedTypes>
+  <name>АктОРасхожденияхПослеПриемки</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <managerModule>Extended</managerModule>
+  </extension>
+  <forms uuid="62165877-ee4a-440b-8d29-444c5d4b5d50" extendedConfigurationObject="5f32817b-d371-42b6-a31a-7257545687c4">
+    <name>ФормаДокумента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+  <tabularSections uuid="7fc94221-4fe1-42fa-b6fb-07b1228f3746" extendedConfigurationObject="8cc238f8-e43e-4ab6-8d85-df34a5c43a79">
+    <producedTypes>
+      <objectType typeId="dea7ab2e-2400-4ecc-a7c1-e414c9b0309c" valueTypeId="036bb920-7b85-45e0-9b31-89d336fa1643"/>
+      <rowType typeId="87588883-0967-4ff3-9576-d4a963a2c7ee" valueTypeId="a1b1c137-e546-4f41-bfd3-d6fcccb0f97a"/>
+    </producedTypes>
+    <name>Товары</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+    <attributes uuid="ab26899c-6f26-4356-8ab8-f44d9f2d86d4">
+      <name>ЮИК_ОтражатьРасхожденияПоОбязательствам</name>
+      <synonym>
+        <key>ru</key>
+        <value>Отражать расхождения по обязательствам</value>
+      </synonym>
+      <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+        <synonym>Extended</synonym>
+        <choiceForm>Extended</choiceForm>
+      </extension>
+      <type>
+        <types>Boolean</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+</mdclass:Document>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="6253c224-78b6-40d1-b63f-bcd1e8889c42" extendedConfigurationObject="69ec59c6-f56d-4522-9097-9fe67516b81d">
+  <producedTypes>
+    <objectType typeId="ff8e2e18-ad00-4f72-97d6-de8f27debdd5" valueTypeId="8260a03a-6971-4ad2-9b0c-b05dca156765"/>
+    <refType typeId="7f2db4b1-3db3-457c-8597-975d8de74119" valueTypeId="62079e10-e8f2-4d36-a4ad-5d7362769238"/>
+    <selectionType typeId="77d605d3-fce0-451a-842a-3f9c573f79e3" valueTypeId="f879f1d8-15d4-42ec-a9ef-fd5e5cef36f5"/>
+    <listType typeId="b2137e70-b610-4fe4-809c-c01769535b85" valueTypeId="b862e35a-df8a-4315-bdfa-75f37218c275"/>
+    <managerType typeId="e4cf547f-f964-433d-b0b1-531008abf350" valueTypeId="e583ea93-ffd9-4360-ad6d-fbfefdc63b49"/>
+  </producedTypes>
+  <name>КорректировкаРеализации</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Document>

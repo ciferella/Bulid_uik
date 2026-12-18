@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="837c1768-0529-432a-9c79-a427c6245410">
+  <name>ОбменДанными</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обмен данными</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>ExchangePlan.ЮИК_ОбменЛогистика</content>
+  <content>WebService.ExchangeLogistics</content>
+  <content>InformationRegister.ЮИК_СостояниеОбменовЛогистика</content>
+  <content>Enum.ЮИК_РезультатыОбменаСЛогистика</content>
+  <content>Enum.ЮИК_ДействияПриОбменеСЛогистика</content>
+  <content>CommonPicture.ЮИК_СостоянияОбменЛогитсика</content>
+  <content>ExchangePlan.ЮИК_ОбменКомплекс</content>
+  <content>InformationRegister.ЮИК_СостояниеОбменовКомплекс</content>
+  <parentSubsystem>Subsystem.ЮИК_Подсистема</parentSubsystem>
+</mdclass:Subsystem>

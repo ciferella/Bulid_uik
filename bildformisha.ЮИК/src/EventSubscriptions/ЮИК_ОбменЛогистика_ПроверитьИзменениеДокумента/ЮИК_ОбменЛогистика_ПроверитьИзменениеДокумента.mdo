@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b5ef365a-f37a-4024-a6ec-56cbcdef55c9">
+  <name>ЮИК_ОбменЛогистика_ПроверитьИзменениеДокумента</name>
+  <synonym>
+    <key>ru</key>
+    <value>Проверить изменение документа перед записью</value>
+  </synonym>
+  <source>
+    <types>DocumentObject.РасходныйОрдерНаТовары</types>
+    <types>DocumentObject.РеализацияТоваровУслуг</types>
+    <types>DocumentObject.ПриходныйОрдерНаТовары</types>
+  </source>
+  <event>BeforeWrite</event>
+  <handler>CommonModule.ЮИК_ОбменЛогистикаВызовСервера.ПодпискаНаСобытие_ПроверитьИзменениеДокумента</handler>
+</mdclass:EventSubscription>

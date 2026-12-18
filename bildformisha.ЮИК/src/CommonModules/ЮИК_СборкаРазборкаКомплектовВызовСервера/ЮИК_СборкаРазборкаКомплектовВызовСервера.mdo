@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9cde6aae-a0f5-4980-aa9b-cf668ae3c57d">
+  <name>ЮИК_СборкаРазборкаКомплектовВызовСервера</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сборка разборка комплектов вызов сервера</value>
+  </synonym>
+  <server>true</server>
+  <serverCall>true</serverCall>
+</mdclass:CommonModule>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2be67509-2883-4b55-8438-95e583e5b365">
+  <name>ЮИК_ДополнительныеЗатратыВызовСервера</name>
+  <synonym>
+    <key>ru</key>
+    <value>Дополнительные затраты вызов сервера</value>
+  </synonym>
+  <server>true</server>
+  <serverCall>true</serverCall>
+</mdclass:CommonModule>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d7dc3feb-20f5-457a-bb14-a445f5427b71">
+  <name>ЮИК_ОбменКомплекс_ПроверитьИзменениеДокумента</name>
+  <synonym>
+    <key>ru</key>
+    <value>Проверить изменение документа перед записью</value>
+  </synonym>
+  <source>
+    <types>DocumentObject.РасходныйОрдерНаТовары</types>
+    <types>DocumentObject.ПриобретениеУслугПрочихАктивов</types>
+    <types>DocumentObject.ВозвратТоваровОтКлиента</types>
+    <types>DocumentObject.ЗаданиеНаПеревозку</types>
+    <types>DocumentObject.ПрочиеДоходыРасходы</types>
+    <types>DocumentObject.ПриобретениеТоваровУслуг</types>
+    <types>DocumentObject.ТаможеннаяДекларацияИмпорт</types>
+    <types>DocumentObject.ЗаказКлиента</types>
+    <types>DocumentObject.РеализацияТоваровУслуг</types>
+    <types>DocumentObject.ПриходныйОрдерНаТовары</types>
+  </source>
+  <event>BeforeWrite</event>
+  <handler>CommonModule.ЮИК_ОбменКомплексВызовСервера.ПодпискаНаСобытие_ПроверитьИзменениеДокумента</handler>
+</mdclass:EventSubscription>

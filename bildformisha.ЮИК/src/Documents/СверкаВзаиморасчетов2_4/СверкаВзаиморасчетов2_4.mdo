@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="b132a801-1f79-4327-b9a6-050a66b9d4a2" extendedConfigurationObject="4d4f485d-952a-4cb3-a5a4-ebcb15b9dff3">
+  <producedTypes>
+    <objectType typeId="88eebc34-4db3-4545-922d-f2e72a7f6861" valueTypeId="29981d80-a608-4642-a18b-247ac322927f"/>
+    <refType typeId="c9652d76-d784-4fd3-8dab-1a1ae629d3e8" valueTypeId="5e705ce2-cb4a-4520-a764-c440b356f708"/>
+    <selectionType typeId="9fc35af3-7bab-451f-8d50-7313d7676f27" valueTypeId="ad6f035c-2234-4da4-b8cb-8a4f1b57d03b"/>
+    <listType typeId="8d1e5345-5285-436e-9761-54edae3f4d54" valueTypeId="7e680047-5b6a-4c35-97ba-a05fa852828a"/>
+    <managerType typeId="785c90ef-8827-4ccc-baa8-cfc803961c49" valueTypeId="1b7743cf-fe31-42e3-9c9e-e1670c4c98a6"/>
+  </producedTypes>
+  <name>СверкаВзаиморасчетов2_4</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <managerModule>Extended</managerModule>
+  </extension>
+  <forms uuid="af540cca-cc03-4e09-b661-ac8e95945982" extendedConfigurationObject="2771dc29-5989-4ffd-b1ac-fdaa10d4059b">
+    <name>НастройкаПечати</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+  <templates uuid="aae95300-0bde-4f2f-9dfe-0ad7d45d96d9">
+    <name>ЮИК_MXL_АктСверкиВзаимныхРасчетов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Акт сверки взаимных расчетов</value>
+    </synonym>
+  </templates>
+</mdclass:Document>

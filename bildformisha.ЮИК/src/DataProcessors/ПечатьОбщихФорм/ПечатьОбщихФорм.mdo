@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="3f8d8e46-a1d2-47de-85b6-f12238fc8648" extendedConfigurationObject="4d9d7f8f-d45b-4221-9a9a-49694acadf73">
+  <producedTypes>
+    <objectType typeId="408b9c4b-e0c2-400c-84fe-4d00f9e56e43" valueTypeId="19ea0539-a404-486e-bf31-5415fcbafb6c"/>
+    <managerType typeId="689f387c-291e-46fb-ae21-37773778eba6" valueTypeId="8607932e-2371-47dc-825d-ce619e068099"/>
+  </producedTypes>
+  <name>ПечатьОбщихФорм</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DataProcessorExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <managerModule>Extended</managerModule>
+  </extension>
+  <templates uuid="5d8e1ece-1e3a-44ec-8b49-1b65fef0f1e5">
+    <name>ЮИК_ПФ_MXL_НакладнаяСупер</name>
+    <synonym>
+      <key>ru</key>
+      <value>Накладная для Супер</value>
+    </synonym>
+  </templates>
+  <templates uuid="530792f2-50ce-4733-99c9-b344fa58318f">
+    <name>ЮИК_ПФ_MXL_ПриходныйСкладскойОрдер</name>
+    <synonym>
+      <key>ru</key>
+      <value>Приходный складской ордер</value>
+    </synonym>
+  </templates>
+  <templates uuid="db6be0f3-c26b-4dc0-a42e-44186e964004">
+    <name>ЮИК_ПФ_MXL_РасходныйСкладскойОрдер</name>
+    <synonym>
+      <key>ru</key>
+      <value>Расходный складской ордер</value>
+    </synonym>
+  </templates>
+  <templates uuid="dda6cd5f-90e0-485c-bf9d-7a37acd3e446">
+    <name>ЮИК_ПФ_MXL_УниверсальныйПередаточныйДокумент1096</name>
+    <synonym>
+      <key>ru</key>
+      <value>Универсальный передаточный документ (в редакции Постановления № 534) </value>
+    </synonym>
+  </templates>
+  <templates uuid="959757d0-52d6-47e4-ab8f-a977a45c69a9">
+    <name>ЮИК_ПФ_MXL_УниверсальныйПередаточныйДокумент1096_2_5</name>
+    <synonym>
+      <key>ru</key>
+      <value>Универсальный передаточный документ (в редакции Постановления № 534) </value>
+    </synonym>
+  </templates>
+</mdclass:DataProcessor>

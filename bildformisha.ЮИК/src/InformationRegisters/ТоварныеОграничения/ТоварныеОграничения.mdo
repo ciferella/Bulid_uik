@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="28d9a9fc-d773-490d-afdd-cc13199908b5" extendedConfigurationObject="71ecd0a2-defd-4369-ab36-96a816f4a3b0">
+  <producedTypes>
+    <selectionType typeId="7cee1c10-803b-41f3-8fdf-f17be5b0d9da" valueTypeId="f2012f57-2614-49e3-9703-6851e6ec7e87"/>
+    <listType typeId="f8e6e106-4ae0-422e-8fd3-ff2f3a35291d" valueTypeId="f7602749-d270-411a-b86c-6c890aa9cb96"/>
+    <managerType typeId="be9ce624-9b0b-453d-9146-a3218edda508" valueTypeId="848de208-16cb-484e-935a-fefcaeb8ae57"/>
+    <recordSetType typeId="e37a9a46-156a-4e09-9096-2caad5654c37" valueTypeId="2d324862-f07b-4ce0-926e-969d10aee652"/>
+    <recordKeyType typeId="1075c04d-9dd6-40c6-baba-7e19f7870741" valueTypeId="b5361942-aaf2-44aa-aa4b-030ee91b4967"/>
+    <recordType typeId="7ceaac5e-f030-47bc-8eb1-9da56bc1f4a2" valueTypeId="62ad053e-fde7-4e0a-ac97-39688fe5c519"/>
+    <recordManagerType typeId="1a5c947e-724c-41e1-b83a-59fc2eb948d0" valueTypeId="40a6b5f3-f6f3-441e-9226-c472a43fd597"/>
+  </producedTypes>
+  <name>ТоварныеОграничения</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:InformationRegisterExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <informationRegisterPeriodicity>Checked</informationRegisterPeriodicity>
+    <writeMode>Checked</writeMode>
+    <managerModule>Extended</managerModule>
+  </extension>
+</mdclass:InformationRegister>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9f61edf6-331c-4c8b-a8f4-03a786402b1e">
+  <name>ЮИК_ЧтениеСправочникаЛейблы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Чтение справочника лейблы (ЮИК)</value>
+  </synonym>
+</mdclass:Role>

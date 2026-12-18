@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="222c483a-0e13-430a-9217-f2c47639023d">
+  <name>ЮИК_ОбеспечениеПотребностейВызовСервера</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обеспечение потребностей вызов сервера</value>
+  </synonym>
+  <server>true</server>
+  <serverCall>true</serverCall>
+</mdclass:CommonModule>

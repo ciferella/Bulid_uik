@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="51c4ff14-1668-4021-93e7-e3a81a0bbbc1">
+  <name>ЮИК_КредиторскаяЗадолженность</name>
+  <synonym>
+    <key>ru</key>
+    <value>Кредиторская задолженность</value>
+  </synonym>
+</mdclass:CommonPicture>

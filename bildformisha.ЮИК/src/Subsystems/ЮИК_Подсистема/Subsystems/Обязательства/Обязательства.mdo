@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ae2e050d-4fc5-46c9-9108-be8543d81b3f">
+  <name>Обязательства</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обязательства</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <content>CommonPicture.ЮИК_ДебиторскаяЗадолженность</content>
+  <content>CommonPicture.ЮИК_КредиторскаяЗадолженность</content>
+  <content>InformationRegister.ЮИК_КорректировкиЗадолженностиПоАктамОРасхожденияхПослеПриемки</content>
+  <parentSubsystem>Subsystem.ЮИК_Подсистема</parentSubsystem>
+</mdclass:Subsystem>

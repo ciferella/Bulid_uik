@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="cf31106a-ce35-49e9-9c02-f004df732073">
+  <name>ЮИК_СогласованияМаркетинговыхАкцийОтделИТ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Согласования маркетинговых акций (Отдел ИТ) (ЮИК)</value>
+  </synonym>
+</mdclass:Role>

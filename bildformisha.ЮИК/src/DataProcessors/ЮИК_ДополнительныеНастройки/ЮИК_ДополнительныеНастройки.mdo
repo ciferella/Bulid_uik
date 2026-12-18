@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="41423fbf-3759-47b8-af1e-3c1a48d75174">
+  <producedTypes>
+    <objectType typeId="c7068b9c-1b20-47f5-9d98-9e34c0403184" valueTypeId="7f6b4168-e085-45ee-9fb2-7645f8cfa6ef"/>
+    <managerType typeId="4bad0fcf-1c0a-499c-9166-b86d3de22022" valueTypeId="b112eab5-d5c4-42da-9811-747387b6d946"/>
+  </producedTypes>
+  <name>ЮИК_ДополнительныеНастройки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Дополнительные настройки © ЮИК</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.ЮИК_ДополнительныеНастройки.Form.ФормаНастроек</defaultForm>
+  <forms uuid="2697be65-903d-4b99-863a-088eb9c40221">
+    <name>ФормаНастроек</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма настроек</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

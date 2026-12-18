@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ChartOfCharacteristicTypes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="36575e1a-35fe-464f-893e-f6a7ce570434" extendedConfigurationObject="21895752-24ac-4d5e-a4e1-d350a6d1d68d">
+  <producedTypes>
+    <objectType typeId="91ee8cfa-1827-40c9-83b3-e925475f8af6" valueTypeId="7fcf1d58-3712-4773-ac34-a2affc20796f"/>
+    <refType typeId="839873c5-000b-4ebe-b6db-7a230249bb4a" valueTypeId="1cd44963-84e4-4032-8847-9c99f04151c9"/>
+    <selectionType typeId="cc2eec0f-0743-4e58-81aa-4a6327d26a0c" valueTypeId="e681c3b5-6449-4463-9081-3b3f20183195"/>
+    <listType typeId="5b1b47fd-2be9-486b-b55f-66a96f97f54a" valueTypeId="2c128de2-dda9-4825-abbf-224d90c410f1"/>
+    <managerType typeId="23a95bf4-86d6-4cbf-b550-7847422e7fb6" valueTypeId="60ca6176-d95b-4fe0-8432-45c0d2782355"/>
+    <containerType typeId="ecf010f0-4974-422f-bc7e-842479fc0a55" valueTypeId="b6d09d81-4736-4745-a4d6-03b23404e042"/>
+  </producedTypes>
+  <name>СтатьиРасходов</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:ChartOfCharacteristicTypesExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <typeExtension/>
+  </extension>
+</mdclass:ChartOfCharacteristicTypes>

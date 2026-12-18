@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e486eb04-236f-4df5-bc0a-4b4f9587aecf">
+  <name>ЮИК_ОбработкаПроверкиЗаполнения_Справочники</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обработка проверки заполнения для всех справочников</value>
+  </synonym>
+  <source>
+    <types>CatalogObject</types>
+  </source>
+  <event>FillCheckProcessing</event>
+  <handler>CommonModule.ЮИК_ОбщийМодульВызовСервера.ПодпискаНаСобытие_ОбработкаПроверкиЗаполнения_Справочники</handler>
+</mdclass:EventSubscription>

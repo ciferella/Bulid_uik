@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="384307d7-8859-4ee5-a75e-dc6549483e07" extendedConfigurationObject="be6c7627-3a81-434a-bccf-007a451c8959">
+  <producedTypes>
+    <objectType typeId="6bc93e5f-21e4-4c14-be3d-086d06c7e1d4" valueTypeId="e9485e63-622e-4e11-8f87-69374e3c35a3"/>
+    <managerType typeId="a2d4a597-4452-4c97-a4ee-42983df8a42a" valueTypeId="c578aa87-0d92-423c-aa07-5c5f94bb5e41"/>
+  </producedTypes>
+  <name>ЖурналДокументовЗакупки</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DataProcessorExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <forms uuid="7bd97079-eda4-4086-9607-d57bf6f4040c" extendedConfigurationObject="b764ce5b-5c05-4026-92bf-9dd9f13fa4dd">
+    <name>СписокНакладныеКОформлению</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+  <forms uuid="4d399422-d2d8-4fc8-9bef-7a2ee8829312" extendedConfigurationObject="56952c96-b410-40fa-b1e6-c680c9de0e6e">
+    <name>ФормаПодбораТоваровИзЗаказа</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+  <forms uuid="4c78f291-254a-4701-8f0b-da000144e53e" extendedConfigurationObject="6f52e38b-c9a9-4811-97bd-dea8e49cb184">
+    <name>СписокДокументов</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:DataProcessor>

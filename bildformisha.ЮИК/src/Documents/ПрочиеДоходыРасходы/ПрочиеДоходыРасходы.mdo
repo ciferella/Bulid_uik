@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="88b51874-73ec-41d8-89d6-067ce2eab139" extendedConfigurationObject="59e930f5-213f-4dac-96fa-b6988ca7380e">
+  <producedTypes>
+    <objectType typeId="876629fc-8795-42fc-924c-7e0a38059b14" valueTypeId="636112fe-f878-4850-be7d-7aeb83f876aa"/>
+    <refType typeId="b8f5aa6d-b53e-451c-971e-5bad08a7f93b" valueTypeId="07b99c2f-26df-4e79-9e63-896927907e1d"/>
+    <selectionType typeId="e3b8cf44-f595-46dc-b345-547760958c2b" valueTypeId="cbf9f333-ca39-4338-a7a8-4e0269eb0e94"/>
+    <listType typeId="c8716e01-9cfa-460a-9214-44cfe1b4d8d4" valueTypeId="5e7de8ab-0343-4557-99e0-e4352d7bcea9"/>
+    <managerType typeId="b727b4cf-ce37-45f0-b4ba-cdade340c1b3" valueTypeId="6f33b513-8bf5-43fd-8d79-017a5539b5da"/>
+  </producedTypes>
+  <name>ПрочиеДоходыРасходы</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Document>

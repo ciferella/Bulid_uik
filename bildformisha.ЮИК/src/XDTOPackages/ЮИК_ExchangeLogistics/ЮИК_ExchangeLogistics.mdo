@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:XDTOPackage xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6585ab6e-ff3a-4ce5-9ba6-6e90bb98f9ae">
+  <name>ЮИК_ExchangeLogistics</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обмен 1С:Логистика 3.0</value>
+  </synonym>
+  <namespace>http://uik.su/bild/logistics</namespace>
+</mdclass:XDTOPackage>

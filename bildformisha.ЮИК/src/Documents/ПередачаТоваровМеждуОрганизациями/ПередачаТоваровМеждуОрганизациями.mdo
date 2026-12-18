@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="fbf000d8-7401-4d17-b93d-4e5c50192e2d" extendedConfigurationObject="72b83c8f-0045-4910-bcc8-b09974e023b3">
+  <producedTypes>
+    <objectType typeId="e8d75b4d-6fa8-4e16-a35a-910ac9b5c9dd" valueTypeId="49b95ab6-d371-459e-ac7b-6ab72efb2d37"/>
+    <refType typeId="67217e62-78ec-471e-8ea0-08f70a8d41f9" valueTypeId="fd0eba7f-8ccf-42d3-adfe-cad813e1b258"/>
+    <selectionType typeId="0ea44c4b-bf62-4968-8d8f-c83ce0237c39" valueTypeId="7772625e-b25c-4072-b2af-289aa5ba6243"/>
+    <listType typeId="4a792f8c-b244-4130-80b4-437e1fb7212b" valueTypeId="3316aed3-119c-4ac1-9fb5-a7ab7a7f90f4"/>
+    <managerType typeId="27858f32-a1d1-4349-97f4-6a81031d1a21" valueTypeId="1a6429bb-8fb3-4e5e-a556-7296acfa002a"/>
+  </producedTypes>
+  <name>ПередачаТоваровМеждуОрганизациями</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <tabularSections uuid="42b3b482-b5f8-4393-b747-02e76e5eba17" extendedConfigurationObject="836e7bf0-3a96-41d9-ad73-f09a1c84c495">
+    <producedTypes>
+      <objectType typeId="6b7fda68-e14c-4948-b6a8-21121de9bc6b" valueTypeId="9428c3f9-8a8a-4d71-aa24-cf93962a4d6e"/>
+      <rowType typeId="3ea3c44c-9f03-4808-a5cf-56dc3897ec08" valueTypeId="e9a9a3aa-640b-47fa-a47f-e2c898a33049"/>
+    </producedTypes>
+    <name>ВидыЗапасов</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+    <attributes uuid="4e808d29-9a2d-4514-bcb7-c9425acca696">
+      <name>ЮИК_ИдентификаторСтрокиТовары</name>
+      <synonym>
+        <key>ru</key>
+        <value>Идентификатор строки товары (ЮИК)</value>
+      </synonym>
+      <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+        <synonym>Extended</synonym>
+        <tooltip>Extended</tooltip>
+        <choiceForm>Extended</choiceForm>
+      </extension>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>36</length>
+        </stringQualifiers>
+      </type>
+      <toolTip>
+        <key>ru</key>
+        <value>Уникальный идентификатор строки документа</value>
+      </toolTip>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+    </attributes>
+  </tabularSections>
+</mdclass:Document>

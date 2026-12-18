@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="c06245e5-7a9b-4b09-bcf5-2abb188ef02c" extendedConfigurationObject="e3378005-c441-43e5-8af1-e43e0249470e">
+  <name>СинхронизацияДанных</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:SubsystemExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <content>Extended</content>
+    <commandInterface>Extended</commandInterface>
+  </extension>
+  <content>ExchangePlan.ЮИК_ОбменЛогистика</content>
+  <content>ExchangePlan.ЮИК_ОбменКомплекс</content>
+</mdclass:Subsystem>

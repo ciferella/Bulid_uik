@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="611b6556-58ba-4459-88a6-d42be14990da">
+  <name>ЮИК_ИзменениеПараметровФормированияБухгалтерскогоНаименованияНоменклатуры</name>
+  <synonym>
+    <key>ru</key>
+    <value>Изменение параметров формирования бух. наименования номенклатуры (ЮИК)</value>
+  </synonym>
+</mdclass:Role>

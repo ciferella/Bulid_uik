@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="74eb3c17-9f73-425b-885c-50c057749934" extendedConfigurationObject="014a1ba2-9544-46c8-822a-aad0120847fa">
+  <producedTypes>
+    <refType typeId="233417ba-4592-458f-bc9a-13bba7d7778e" valueTypeId="cf2a6b6d-0ee6-4a10-aaad-cc08265cc16a"/>
+    <listType typeId="5210503e-b545-450f-aba9-8003d0687a38" valueTypeId="46db8f4a-f62a-4077-a345-93827e6ea097"/>
+    <managerType typeId="baddea81-797c-47a0-bd2f-75beafd0627c" valueTypeId="80c0dce9-c257-4927-b4a3-166cf8e124b5"/>
+  </producedTypes>
+  <name>СпособыОтраженияАктовОРасхожденияПослеПоступления</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="35ba168b-2257-435b-94d7-13b73aad7376" extendedConfigurationObject="607ae4cb-c596-41ab-9bce-863fe171f27f">
+    <name>ИсправлениеПервичныхДокументов</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="de9299e2-978d-4178-8a0a-3410c7525256" extendedConfigurationObject="0e9b52c9-09a5-4d07-a40b-f60160fb2b84">
+    <name>ОформлениеКорректировокПоступления</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

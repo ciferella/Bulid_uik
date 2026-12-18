@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="71f84d79-49a4-44f5-91fd-86cd88713b86" extendedConfigurationObject="a0d23ed1-bf0e-492c-a81b-0b3c33369250">
+  <producedTypes>
+    <refType typeId="becbf607-4c58-4435-9fc3-869798a1b056" valueTypeId="b9fd73f3-e746-44a0-b4c1-ad6a5b0f1ed5"/>
+    <listType typeId="a2236485-d636-44b7-86b6-255c612633e1" valueTypeId="d7a634e4-800a-4877-a7f2-076e293de5dd"/>
+    <managerType typeId="1705a1ae-3e88-4fbb-a7d5-1d783d084851" valueTypeId="5c456834-dad2-44b1-b357-0094d359c9a3"/>
+  </producedTypes>
+  <name>ВариантыДействийПоРасхождениямВАктеПослеПриемки</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <forms uuid="b2fe8195-d553-4cb5-bf36-4723f358b746" extendedConfigurationObject="e4115fb8-52c8-4e57-989b-d49791a526c8">
+    <name>ФормаВыбора</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Enum>

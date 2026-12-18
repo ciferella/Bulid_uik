@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="9f396124-279a-4926-8ca8-26871b0c2624" extendedConfigurationObject="46bd86cd-8521-46c5-b121-55593ccd011f">
+  <producedTypes>
+    <objectType typeId="7236e9ee-04c0-4779-b06e-d0b6b2c8cc48" valueTypeId="30e67b40-15b8-49a6-8c32-927b0194d7f0"/>
+    <refType typeId="5ff1837e-d8f1-43a3-b7e7-c75deec44924" valueTypeId="cc490c09-c3f5-4f8f-8ad4-a2c0c8c45812"/>
+    <selectionType typeId="c1f4dea8-6a6b-4049-826a-c53829dce83f" valueTypeId="3fff74e7-b65f-4ba3-a469-a4936be58b59"/>
+    <listType typeId="4d353024-802d-4893-bd24-ba3147f6864d" valueTypeId="3475ba15-a3a6-4b89-9a73-986670eb8af1"/>
+    <managerType typeId="0ba0717c-a8bb-497e-9dc0-09571ed4f3ea" valueTypeId="8929daee-d6ec-4ff9-b5fe-117ead71ffc8"/>
+  </producedTypes>
+  <name>ПересортицаТоваров</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <objectModule>Extended</objectModule>
+  </extension>
+  <forms uuid="5c2c7c3b-1152-42ae-b93e-dc647aa5b78e" extendedConfigurationObject="2c9c36f1-7d55-4fa3-91c7-9f23c3c2c295">
+    <name>ФормаДокумента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+  <tabularSections uuid="b5be7422-41f3-4f6f-8fa9-6237d2fb1c8b" extendedConfigurationObject="cc10d082-3b11-42c7-ad46-d2e50b718f94">
+    <producedTypes>
+      <objectType typeId="f3acb361-a677-42d8-bd3a-40e0c7446f8d" valueTypeId="76d4ed75-4fd9-4e61-82ef-a1fd3e3dc1dd"/>
+      <rowType typeId="0ae92ee2-7552-438e-9141-e3b5c8c2b098" valueTypeId="ec388493-498c-4fce-a365-312029e009b0"/>
+    </producedTypes>
+    <name>Товары</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+    <attributes uuid="10041313-2a95-4fda-ab22-ffa6753df8a1">
+      <name>ЮИК_Себестоимость</name>
+      <synonym>
+        <key>ru</key>
+        <value>Себестоимость</value>
+      </synonym>
+      <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+        <synonym>Extended</synonym>
+        <choiceForm>Extended</choiceForm>
+      </extension>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>15</precision>
+          <scale>2</scale>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+</mdclass:Document>

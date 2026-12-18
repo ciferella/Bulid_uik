@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="23d5b47b-7b3f-4c5c-97c5-ec26c6f70658" extendedConfigurationObject="07b3c407-9a3a-4f94-b798-226c96d66840">
+  <producedTypes>
+    <objectType typeId="f0d91d1c-108f-4520-a9fc-e7f28f2a0873" valueTypeId="7e7ec02a-0b11-4074-aca3-c4210218b5f6"/>
+    <refType typeId="d8684a38-4278-4caf-bfb1-097e88ca093a" valueTypeId="5c94f128-63c2-4668-895e-4cd5918a0811"/>
+    <selectionType typeId="bf905e34-8a1d-44da-b508-3ec10c3797f8" valueTypeId="b720eaf7-c965-4bfa-8772-775d53c656b8"/>
+    <listType typeId="077aafe7-2ed4-4cb6-9c39-c36cd0f9e7ed" valueTypeId="3ac8b5ba-7efe-4975-995a-bec6bc09c8a5"/>
+    <managerType typeId="e108d0b4-bf13-4752-a847-6c2a70096192" valueTypeId="4b3a5358-de90-4e57-a18a-3ffcd04f5e54"/>
+  </producedTypes>
+  <name>Склады</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <managerModule>Extended</managerModule>
+  </extension>
+  <attributes uuid="19448f51-6bd6-43d3-9257-db108c367398">
+    <name>ЮИК_Код</name>
+    <synonym>
+      <key>ru</key>
+      <value>Код</value>
+    </synonym>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <synonym>Extended</synonym>
+      <choiceForm>Extended</choiceForm>
+    </extension>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>11</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="ef52675d-dd29-4497-9bc1-146cc15351e4" extendedConfigurationObject="280ea6c5-73bc-4948-9a45-b1cf91667bce">
+    <name>РазблокированиеРеквизитов</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Catalog>

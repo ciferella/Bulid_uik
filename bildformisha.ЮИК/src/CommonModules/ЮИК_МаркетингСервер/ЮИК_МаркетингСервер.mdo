@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0f839071-f2f2-4018-8c88-1e34031630b5">
+  <name>ЮИК_МаркетингСервер</name>
+  <synonym>
+    <key>ru</key>
+    <value>Маркетинг сервер</value>
+  </synonym>
+  <server>true</server>
+</mdclass:CommonModule>

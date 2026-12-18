@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d374b9d5-2c63-4f0c-b4f5-94b66159127f">
+  <name>ЮИК_ОрдераНаТовары_ПередЗаписью</name>
+  <synonym>
+    <key>ru</key>
+    <value>Проверить тип распоряжения</value>
+  </synonym>
+  <source>
+    <types>DocumentObject.ПриходныйОрдерНаТовары</types>
+  </source>
+  <event>BeforeWrite</event>
+  <handler>CommonModule.ЮИК_ОрдераНаТоварыВызовСервера.ПодпискаНаСобытие_ПередЗаписью</handler>
+</mdclass:EventSubscription>

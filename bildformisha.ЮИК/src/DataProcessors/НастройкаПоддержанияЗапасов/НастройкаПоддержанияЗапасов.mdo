@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="4baa0390-9f40-4780-9f99-301a53d45ea2" extendedConfigurationObject="f82eb591-8e69-4d56-8312-281c23a2a0a8">
+  <producedTypes>
+    <objectType typeId="ca6f9a3c-d918-409b-97e9-88617f5af4cc" valueTypeId="65bc8305-2055-4d6e-9ec2-4332adc338cf"/>
+    <managerType typeId="1ecd317c-b613-45a1-a40d-0ca4deafaf35" valueTypeId="ef3af184-e06b-4b6f-aa27-7e46cced4e1d"/>
+  </producedTypes>
+  <name>НастройкаПоддержанияЗапасов</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DataProcessorExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <forms uuid="0e31fb5f-46bf-43a2-8a2c-539b9e6af9ed" extendedConfigurationObject="764d91cb-1431-4dbb-919c-227a50094c56">
+    <name>Форма</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:DataProcessor>

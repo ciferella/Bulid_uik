@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="7f583dd5-1ca1-4412-89ba-438590975ca8" extendedConfigurationObject="a63d239c-2646-4ee8-8171-17bbb2a8ccda">
+  <producedTypes>
+    <selectionType typeId="86f61a9b-d121-42b5-8cf5-cf82f47c8a5a" valueTypeId="36e9b4cd-4b66-4bfb-b7b2-e0fee32789b9"/>
+    <listType typeId="f3c69541-f15a-4072-b6f4-e007b24e10aa" valueTypeId="ac161623-69ac-4297-8331-0088061ba0ff"/>
+    <managerType typeId="8d215753-45f3-472f-bf4b-e22eec65c592" valueTypeId="6ae5d799-7dad-4818-a9e9-b807e8ed6f10"/>
+    <recordSetType typeId="fe9651e0-a276-4e82-90b4-6a446d9132ca" valueTypeId="59af6a40-90e9-4268-b2e9-c9ec59fe8218"/>
+    <recordKeyType typeId="8056a5c9-df29-427d-a59b-dd36a879c128" valueTypeId="6b1bf558-291b-4c6c-8721-251b4349e3da"/>
+    <recordType typeId="33ded774-0331-432f-a994-b28249701d8d" valueTypeId="40df435b-c4ee-49eb-9f32-de3c69e4e454"/>
+    <recordManagerType typeId="96ff0a74-cbe9-4fbf-b141-182e2eae3415" valueTypeId="8fe67008-399d-489b-b5ea-471591a3f6c5"/>
+  </producedTypes>
+  <name>ГрафикПлатежей</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:InformationRegisterExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <informationRegisterPeriodicity>Checked</informationRegisterPeriodicity>
+    <writeMode>Checked</writeMode>
+    <managerModule>Extended</managerModule>
+  </extension>
+</mdclass:InformationRegister>

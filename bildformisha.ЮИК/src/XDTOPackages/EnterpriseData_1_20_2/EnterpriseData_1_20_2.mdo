@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:XDTOPackage xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="2952bb1d-dbf5-401f-ac0b-ce2665674b40" extendedConfigurationObject="6ebc8b8e-3ac6-4378-81c9-888b683ecd11">
+  <name>EnterpriseData_1_20_2</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:XDTOPackageExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <namespace>Checked</namespace>
+    <package>Extended</package>
+  </extension>
+  <namespace>http://v8.1c.ru/edi/edi_stnd/EnterpriseData/1.20</namespace>
+</mdclass:XDTOPackage>

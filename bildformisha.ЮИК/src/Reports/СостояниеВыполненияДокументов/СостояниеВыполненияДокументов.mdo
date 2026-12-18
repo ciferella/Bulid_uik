@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="c46652f6-3068-44e7-99c1-ae49629995fb" extendedConfigurationObject="b00ba8fd-5cb6-4add-80fb-3da9289e2c0f">
+  <producedTypes>
+    <objectType typeId="bdf54a27-970b-4c39-9a89-484e83793bf4" valueTypeId="e87ee39d-0092-4aa2-a61b-64c276560421"/>
+    <managerType typeId="efd753cd-bc66-4084-a722-1b5e7220728d" valueTypeId="b227847f-c2d9-4dc1-b738-6d0ac13eca1c"/>
+  </producedTypes>
+  <name>СостояниеВыполненияДокументов</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:ReportExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <managerModule>Extended</managerModule>
+  </extension>
+  <templates uuid="00a1de17-6408-42b4-9006-baa2c596913e" extendedConfigurationObject="bd7f9d78-0c19-4cbf-a261-3e79d4e90ed0">
+    <name>Макет</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicTemplateExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <template>Extended</template>
+    </extension>
+  </templates>
+</mdclass:Report>

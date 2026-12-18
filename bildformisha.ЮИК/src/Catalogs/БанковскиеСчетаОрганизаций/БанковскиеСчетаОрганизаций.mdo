@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="7e8c1444-6cf6-47a1-a200-a74ea57c6615" extendedConfigurationObject="3ae14a42-8682-40cf-934f-6f3d533900c2">
+  <producedTypes>
+    <objectType typeId="522bd4e6-23c7-4732-9c29-22dfd7ed8b6a" valueTypeId="a5f0fa43-2ef5-4eb9-87eb-68b4f4efe880"/>
+    <refType typeId="fe509252-caf2-4543-af41-a869a469f502" valueTypeId="4aea7dd2-74ba-43e4-b2cd-7272ab6d8365"/>
+    <selectionType typeId="fee3074c-5deb-46ed-8014-91eb7636ded4" valueTypeId="7e6435dd-341d-4948-9d4e-99499b55e7f2"/>
+    <listType typeId="c8d829b2-3935-4cf2-b6a7-1189af03dcf9" valueTypeId="fc73edce-a6b4-46c5-952a-87521d445a44"/>
+    <managerType typeId="79474b8d-2afd-44ff-8dc6-ed8e63f32ad9" valueTypeId="4ceea2e5-dc80-4935-b2dd-b49cab3ff637"/>
+  </producedTypes>
+  <name>БанковскиеСчетаОрганизаций</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

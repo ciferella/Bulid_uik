@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="80c6cb35-6911-452f-bbbc-39700c4ea45b">
+  <name>ЮИК_РегистрироватьЦеныПоставщиковАвтоматически</name>
+  <synonym>
+    <key>ru</key>
+    <value>Регистрировать цены поставщиков автоматически (ЮИК)</value>
+  </synonym>
+</mdclass:Role>

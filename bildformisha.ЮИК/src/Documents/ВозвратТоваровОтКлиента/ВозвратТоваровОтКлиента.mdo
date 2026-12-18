@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="fadbf7f8-5480-46e3-8df7-ec5b1b0ec80c" extendedConfigurationObject="69907d01-2fac-4a13-a6a2-2cf0af2a60bf">
+  <producedTypes>
+    <objectType typeId="45855e05-ce0e-4f9a-8c55-d5ae9af3e3bd" valueTypeId="ee2ba28a-5c04-4ab6-bfc8-065092e744ad"/>
+    <refType typeId="f3fa74c6-3ba8-4882-bd31-202faa4a1093" valueTypeId="8be928a9-84ca-4a06-b360-b6d4b8b8718a"/>
+    <selectionType typeId="d5ac1f0a-6c79-4ee8-b236-de4c2100a1ff" valueTypeId="34f2b5e4-af4a-466e-94e9-a86151d50c7a"/>
+    <listType typeId="9a404942-c55b-44bd-a1a8-a5d5c3a7d795" valueTypeId="ba821257-bfb8-4878-9d39-799369990be5"/>
+    <managerType typeId="b4ab436b-540f-4f8d-bdaa-06360953f675" valueTypeId="e5ec2699-d426-4c80-a531-a16407e92fef"/>
+  </producedTypes>
+  <name>ВозвратТоваровОтКлиента</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <objectModule>Extended</objectModule>
+    <managerModule>Extended</managerModule>
+  </extension>
+  <attributes uuid="f6ac9ba5-a7c1-4ae4-b58a-d76ee22d8a22">
+    <name>ЮИК_ДокументРеализацииДополнительный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Документ продажи (дополнительный)</value>
+    </synonym>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <synonym>Extended</synonym>
+      <choiceForm>Extended</choiceForm>
+    </extension>
+    <type>
+      <types>DocumentRef.РеализацияТоваровУслуг</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="da8e9313-23a9-475f-a2f9-fd2a0f670bb1" extendedConfigurationObject="fa49b881-fd89-45b0-8c29-b94bacc19555">
+    <name>ФормаДокумента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Document>

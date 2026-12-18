@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="aae02610-ec97-4828-a430-600c0a3a040b" extendedConfigurationObject="1a6593e1-d0c4-428d-af64-b1161601c46b">
+  <producedTypes>
+    <objectType typeId="1469634c-203f-48e2-a963-7f0ecb5c33b0" valueTypeId="3e16b7a6-a626-4a2f-b6c5-e8e43d5089fe"/>
+    <refType typeId="f9cdd45f-90bb-4b25-8e53-24667b76de38" valueTypeId="52a954e5-b9e1-4184-b670-bc960fb350bf"/>
+    <selectionType typeId="8d003737-5524-4d0b-ae0c-b446b9e7ceb0" valueTypeId="ee861ce0-0fe5-4952-a2e2-c3b7a7c23cc9"/>
+    <listType typeId="a0265fd7-9cfc-4a04-bb6d-df791e5cc9ad" valueTypeId="3b226a94-f159-4ff9-827d-c672f299a27b"/>
+    <managerType typeId="aa6bff28-aa67-4441-a70c-9caddf513f68" valueTypeId="48294858-514c-4de0-a976-d8737c2c98ba"/>
+  </producedTypes>
+  <name>ВидыЦен</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <managerModule>Extended</managerModule>
+  </extension>
+  <attributes uuid="99477184-a9fe-4fb0-840e-d5d31e93b462">
+    <name>ЮИК_УстанавливатьЦенуВНовыхДокументах</name>
+    <synonym>
+      <key>ru</key>
+      <value>Устанавливать цену в новых документах</value>
+    </synonym>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <synonym>Extended</synonym>
+      <choiceForm>Extended</choiceForm>
+    </extension>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="dfe5790c-a9bb-480a-8821-86f73b89bef4">
+    <name>ЮИК_ИспользоватьВМаркетинговыхАкциях</name>
+    <synonym>
+      <key>ru</key>
+      <value>Использовать в маркетинговых акциях</value>
+    </synonym>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <synonym>Extended</synonym>
+      <choiceForm>Extended</choiceForm>
+    </extension>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

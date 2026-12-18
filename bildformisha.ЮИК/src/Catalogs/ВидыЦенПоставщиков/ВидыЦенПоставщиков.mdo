@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="e31556a6-fc8c-40f1-8664-9579df479f1e" extendedConfigurationObject="97e31b19-1a5d-47f7-b1dd-18efaa86646e">
+  <producedTypes>
+    <objectType typeId="2f6ff091-c5e6-41cd-87ad-495089b68404" valueTypeId="4d1b1add-4824-41ef-849d-3058f60c3f9f"/>
+    <refType typeId="9b3ea5d5-9b7b-4504-8f52-6fbbe41c185a" valueTypeId="aee0638f-745b-46d5-a935-6dced303fa52"/>
+    <selectionType typeId="3e2a3de8-edec-4a76-a27e-d16f450aa92b" valueTypeId="8c858e42-2746-427e-bb22-dbd87f86fb91"/>
+    <listType typeId="d3de94b7-f52c-4fd5-a898-7b243d2f43c0" valueTypeId="90e6fb0c-a83b-46e6-82bf-5b2ce6682630"/>
+    <managerType typeId="d3bef445-6cfb-49a9-8df0-098fca8bc115" valueTypeId="dea64d38-bcd4-4b9c-9c2b-fb6023508206"/>
+  </producedTypes>
+  <name>ВидыЦенПоставщиков</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <commands uuid="3d4c2ca0-2a3e-45b7-aaff-9aa95da13e6e">
+    <name>ЮИК_ВидыЦенПоставщиков</name>
+    <synonym>
+      <key>ru</key>
+      <value>Виды цен поставщиков</value>
+    </synonym>
+    <extension xsi:type="mdclassExtension:BasicCommandExtension">
+      <synonym>Extended</synonym>
+      <group>Checked</group>
+    </extension>
+    <group>NavigationPanelOrdinary</group>
+    <representation>Auto</representation>
+  </commands>
+</mdclass:Catalog>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d6720b81-07e0-4ac4-a1bf-68b6ab07342c">
+  <producedTypes>
+    <refType typeId="324bf7cc-93eb-4852-9798-eae4a155edda" valueTypeId="4d35951f-e7c7-4795-b135-aa808683454a"/>
+    <listType typeId="1992eaf6-7add-4612-abb2-d769cd3b8ee5" valueTypeId="dbadd376-31c5-4cae-a6c3-5fbeedea8a35"/>
+    <managerType typeId="017277f6-9d66-4dfd-a7df-b3b339289774" valueTypeId="aaa2a771-0fb4-4fa6-b447-2fa9f6bd4051"/>
+  </producedTypes>
+  <name>ЮИК_РезультатыОбменаСЛогистика</name>
+  <synonym>
+    <key>ru</key>
+    <value>Результаты обмена с 1С:Логистика</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="071c9531-db5a-4f0c-ae32-70c2e2c4bce7">
+    <name>Выполнено</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выполнено</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="203b6fbb-316f-40f9-a0dd-f2f9fe3840b3">
+    <name>ВыполненоСПредупреждениями</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выполнено с предупреждениями</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="1cba45ce-042b-4b98-8fcb-2e6ef80d6fa1">
+    <name>Выполняется</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выполняется</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="796b54e6-ea66-44b6-a539-f842b044de19">
+    <name>Ошибка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ошибка</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

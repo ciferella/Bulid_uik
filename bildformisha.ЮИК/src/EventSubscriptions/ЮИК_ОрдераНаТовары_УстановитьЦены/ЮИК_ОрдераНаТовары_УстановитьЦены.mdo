@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8f114d67-7e5d-4f20-a84c-7736494c5c78">
+  <name>ЮИК_ОрдераНаТовары_УстановитьЦены</name>
+  <synonym>
+    <key>ru</key>
+    <value>Ордера на товары &quot;Обработка проведения&quot;</value>
+  </synonym>
+  <source>
+    <types>DocumentObject.ПриходныйОрдерНаТовары</types>
+  </source>
+  <event>Posting</event>
+  <handler>CommonModule.ЮИК_ОбщийМодульВызовСервера.ПодпискаНаСобытие_ПриходныйОрдерНаТовары_УстановитьЦены</handler>
+</mdclass:EventSubscription>

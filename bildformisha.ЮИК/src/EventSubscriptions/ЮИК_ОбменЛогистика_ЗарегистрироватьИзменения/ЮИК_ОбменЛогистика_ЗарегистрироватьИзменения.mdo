@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="34050e0a-407f-47f5-b7be-1a8e296e5b59">
+  <name>ЮИК_ОбменЛогистика_ЗарегистрироватьИзменения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Зарегистрировать изменения для обмена с 1С:Логистика</value>
+  </synonym>
+  <source>
+    <types>DocumentObject.РасходныйОрдерНаТовары</types>
+    <types>CatalogObject.ВариантыКомплектацииНоменклатуры</types>
+    <types>CatalogObject.Организации</types>
+    <types>CatalogObject.Производители</types>
+    <types>CatalogObject.Номенклатура</types>
+    <types>CatalogObject.Контрагенты</types>
+    <types>DocumentObject.РеализацияТоваровУслуг</types>
+    <types>DocumentObject.ПриходныйОрдерНаТовары</types>
+    <types>CatalogObject.Склады</types>
+  </source>
+  <event>OnWrite</event>
+  <handler>CommonModule.ЮИК_ОбменЛогистикаВызовСервера.ПодпискаНаСобытие_ЗарегистрироватьИзмененияДляОбменаСЛогистика</handler>
+</mdclass:EventSubscription>

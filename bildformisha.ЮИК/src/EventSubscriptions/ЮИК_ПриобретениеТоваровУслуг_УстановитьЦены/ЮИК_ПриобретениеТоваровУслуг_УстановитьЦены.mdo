@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3f61e6f8-0001-425c-a72d-589d7a3c5c4c">
+  <name>ЮИК_ПриобретениеТоваровУслуг_УстановитьЦены</name>
+  <synonym>
+    <key>ru</key>
+    <value>Подписка на событие приобретение товаров услуг установить цены</value>
+  </synonym>
+  <source>
+    <types>DocumentObject.ПриобретениеТоваровУслуг</types>
+  </source>
+  <event>Posting</event>
+  <handler>CommonModule.ЮИК_ОбщийМодульВызовСервера.ПодпискаНаСобытие_ПриобретениеТоваровУслуг_УстановитьЦены</handler>
+</mdclass:EventSubscription>

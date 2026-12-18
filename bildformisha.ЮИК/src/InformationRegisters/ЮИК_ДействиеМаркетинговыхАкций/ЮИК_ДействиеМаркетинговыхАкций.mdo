@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="22bc6237-a810-4fe8-b27d-61adeff2057a">
+  <producedTypes>
+    <selectionType typeId="f8fed434-67cc-499c-898c-333ae8a7a26d" valueTypeId="1e98aaf3-742b-4616-813f-4ebc2191d787"/>
+    <listType typeId="1a68eb78-2ba4-4459-a7ff-b1efbb1b0af5" valueTypeId="b4e631c8-04e3-45c3-8738-83020c2f1d21"/>
+    <managerType typeId="88a53c0b-e64f-42cf-9496-c5385b900677" valueTypeId="d821f679-1a0b-4cb4-b9cd-c0b9b8908d2e"/>
+    <recordSetType typeId="213a3cad-d5f1-41de-836d-73e7634352f3" valueTypeId="520d1245-e125-4edf-aea6-bc1f51e769d2"/>
+    <recordKeyType typeId="6e67f24f-5013-4d91-b001-1e9b0c45f07b" valueTypeId="0cf0d9f5-0878-4416-9c22-2250d44f2794"/>
+    <recordType typeId="b3eaf419-00b9-4d3b-81ec-1a8b432e78d5" valueTypeId="d11ce0de-a1e0-4811-b1db-7775d6ccf035"/>
+    <recordManagerType typeId="fa9db10e-925d-4213-85cc-6eba2e55b81e" valueTypeId="fca6ba36-71e9-4213-96f0-efe08afbd11f"/>
+  </producedTypes>
+  <name>ЮИК_ДействиеМаркетинговыхАкций</name>
+  <synonym>
+    <key>ru</key>
+    <value>Действие маркетинговых акций</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <writeMode>RecorderSubordinate</writeMode>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="0b160a8a-89aa-4edd-8dbc-a257d28b1b5d">
+    <name>СкидкаНаценка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Скидка/наценка</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="27d39ac1-3b85-499b-965a-334913c3c72d">
+    <name>ЦенаПоАкции</name>
+    <synonym>
+      <key>ru</key>
+      <value>Цена по акции</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <attributes uuid="32a34f7f-e94d-4a7d-9f57-bb8e5eaea345">
+    <name>Индивидуальная</name>
+    <synonym>
+      <key>ru</key>
+      <value>Индивидуальная</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="edc8c8e3-eb36-402d-b3bd-89b88f36507c">
+    <name>Вид</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ЮИК_ВидыМаркетинговыхАкций</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="5174b46e-ebd5-447a-b795-ba48b0029417">
+    <name>Лейбл</name>
+    <synonym>
+      <key>ru</key>
+      <value>Лейбл</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ЮИК_Лейблы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <dimensions uuid="6c50a92d-a4cc-4414-a615-3735c1a615f6">
+    <name>Номенклатура</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номенклатура</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Номенклатура</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="15e1b534-9617-45d9-a49c-42a75b70d901">
+    <name>ВидЦены</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид цены</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВидыЦен</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="4ed619cc-6e39-42d5-9048-bf1ca17bd2cf">
+    <name>НачалоДействия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Начало действия</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="364192d7-6ad0-4918-b2c0-0c25959f3b12">
+    <name>ОкончаниеДействия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Окончание действия</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="3c8b8961-3024-4dc1-9f3b-e6ca5f35f359">
+    <name>ПартнерСегмент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Партнер/сегмент</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Партнеры</types>
+      <types>CatalogRef.СегментыПартнеров</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

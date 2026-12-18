@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c48c9726-f59d-41d4-bc71-41959836f284">
+  <name>ЮИК_УстановитьКодСправочника</name>
+  <synonym>
+    <key>ru</key>
+    <value>Установить код справочника</value>
+  </synonym>
+  <source>
+    <types>CatalogObject.Организации</types>
+    <types>CatalogObject.Производители</types>
+    <types>CatalogObject.Контрагенты</types>
+    <types>CatalogObject.Склады</types>
+  </source>
+  <event>BeforeWrite</event>
+  <handler>CommonModule.ЮИК_ОбщийМодульВызовСервера.ПодпискаНаСобытие_УстановитьКодСправочника_ПередЗаписью</handler>
+</mdclass:EventSubscription>

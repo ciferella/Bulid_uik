@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="928fa2df-cf11-401b-b78d-6e54dccb8619" extendedConfigurationObject="f431a900-7d0c-496c-b7ed-5a17f826fd30">
+  <producedTypes>
+    <objectType typeId="bfa644e3-37e1-4fd7-a5c4-01d6c0627781" valueTypeId="98bea00d-8b6c-46f0-9a22-ee122ac4b8fe"/>
+    <refType typeId="05e9d5c1-f96a-4db4-821b-8455e60dbef3" valueTypeId="31f0d389-3cc0-4bc0-9396-ed128252a9b6"/>
+    <selectionType typeId="3e974c41-15ca-403b-a0c3-0bafee3e857d" valueTypeId="dec7d80a-8829-4968-a904-a89c14d5e438"/>
+    <listType typeId="caf73793-b9dd-4e72-8673-4dc0d0ad23d8" valueTypeId="8c898f3a-2435-41de-bd9a-11a6595e0ab6"/>
+    <managerType typeId="8aeda826-c335-4e58-8c0e-7e61dd18c245" valueTypeId="bb61945d-076e-403f-96d4-866efeb903b1"/>
+  </producedTypes>
+  <name>ЦеновыеГруппы</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <attributes uuid="f1096566-75aa-40c7-9611-920532e80536">
+    <name>НаценкаР</name>
+    <synonym>
+      <key>ru</key>
+      <value>Наценка &quot;Р&quot;</value>
+    </synonym>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <synonym>Extended</synonym>
+      <choiceForm>Extended</choiceForm>
+    </extension>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="49cc9c04-e8ac-48f1-bafa-c6264afdaba7">
+    <name>НаценкаД</name>
+    <synonym>
+      <key>ru</key>
+      <value>Наценка &quot;Д&quot;</value>
+    </synonym>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <synonym>Extended</synonym>
+      <choiceForm>Extended</choiceForm>
+    </extension>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="6183789c-9ed5-4cc8-8ba4-c025e3497dc4">
+    <name>НаценкаН</name>
+    <synonym>
+      <key>ru</key>
+      <value>Наценка &quot;Н&quot;</value>
+    </synonym>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <synonym>Extended</synonym>
+      <choiceForm>Extended</choiceForm>
+    </extension>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="133d8f3f-c211-42d1-a1d1-efe45a6342bc" extendedConfigurationObject="9d6af4a2-8228-4feb-a25a-0cddb153cfe9">
+    <name>ФормаЭлемента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Catalog>

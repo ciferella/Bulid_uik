@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f2045de5-5112-45de-80a7-7e8d031f7a97">
+  <name>ЮИК_ИзменениеСостоянийОбменовЛогистика</name>
+  <synonym>
+    <key>ru</key>
+    <value>Изменение состояний обменов 1С:Логистика (ЮИК)</value>
+  </synonym>
+</mdclass:Role>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="0341cf58-0329-4355-b969-e59316b28897" extendedConfigurationObject="1ceef4a2-6b58-45a0-8a75-bb6e3004590f">
+  <producedTypes>
+    <objectType typeId="ba8bf747-b72d-427b-b8d2-8d55969fbec6" valueTypeId="a210baf8-bfff-4920-ba15-5a49c6df95ea"/>
+    <refType typeId="737f1357-bc3a-4b33-af80-5c9517609d14" valueTypeId="aec29d76-ee9c-47a8-ba66-9731e97080b1"/>
+    <selectionType typeId="cd2ef236-8780-4340-83eb-f82e5503cfec" valueTypeId="4017eb60-12cf-46b4-9984-3bc711dcdf04"/>
+    <listType typeId="6f33e660-76ff-4233-a322-d9c8d4d116fa" valueTypeId="8bfcadd5-ad52-4404-8f65-6b08c752101d"/>
+    <managerType typeId="f4175676-311d-4afd-8aab-1b8a5fd32cca" valueTypeId="abc2b50c-077f-465b-8b5b-b60fc985a65f"/>
+  </producedTypes>
+  <name>ЗаказКлиента</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <forms uuid="5f49a349-dce4-4bfb-a2d3-e95b6807af6b" extendedConfigurationObject="279cd8f6-0359-4f1d-a2ff-4df95e464cc4">
+    <name>ФормаСпискаДокументов</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Document>

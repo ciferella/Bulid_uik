@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6fbcd5a0-579e-4b9e-b887-71fced17b41a">
+  <name>ЮИК_РуководительОтделаПродаж</name>
+  <synonym>
+    <key>ru</key>
+    <value>Руководитель отдела продаж (ЮИК)</value>
+  </synonym>
+</mdclass:Role>

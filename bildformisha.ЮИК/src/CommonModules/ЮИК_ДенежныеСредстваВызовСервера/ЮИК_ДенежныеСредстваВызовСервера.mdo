@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b0eccee0-1f80-4e9f-95a0-d9aefb06ba46">
+  <name>ЮИК_ДенежныеСредстваВызовСервера</name>
+  <synonym>
+    <key>ru</key>
+    <value>Денежные средства вызов сервера</value>
+  </synonym>
+  <server>true</server>
+  <serverCall>true</serverCall>
+</mdclass:CommonModule>

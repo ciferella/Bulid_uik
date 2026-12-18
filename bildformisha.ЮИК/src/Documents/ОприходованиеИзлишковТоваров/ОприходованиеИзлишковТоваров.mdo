@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="6333666c-dcb3-4c10-916c-ce11b90dc7d5" extendedConfigurationObject="318716f3-e4be-4c34-873a-a9fafa785399">
+  <producedTypes>
+    <objectType typeId="bc8a6206-d8a0-4063-83d2-e09885503fbb" valueTypeId="305b3902-c251-4270-bc74-2b204d2fc140"/>
+    <refType typeId="2e1b5364-f605-45c7-a886-41fce6b5582f" valueTypeId="1b57b981-e30f-454d-a4b6-771bae3bc4e7"/>
+    <selectionType typeId="e83edb97-642c-4904-ad54-d28ab4ab4a0a" valueTypeId="321ea1ca-131f-419e-a335-2d19fffb3dcb"/>
+    <listType typeId="31951e9f-0db4-49ed-86ac-ebb3f2509069" valueTypeId="c9265d16-116b-4b39-bedc-a904c3f5d595"/>
+    <managerType typeId="32296669-f1d2-4061-9d03-439f9f6107e9" valueTypeId="c436975f-32b5-455a-885d-ef64eae1bfee"/>
+  </producedTypes>
+  <name>ОприходованиеИзлишковТоваров</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <objectModule>Extended</objectModule>
+  </extension>
+</mdclass:Document>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="37b941d5-e93c-44d7-b64f-6f8a727589ff">
+  <name>ЮИК_КонтрольСлужебнойНоменклатуры_ПередЗаписьюДокументаЗаказаПоставщику</name>
+  <synonym>
+    <key>ru</key>
+    <value>Контроль служебной номенклатуры перед записью документа заказа поставщику</value>
+  </synonym>
+  <source>
+    <types>DocumentObject.ЗаказПоставщику</types>
+  </source>
+  <event>BeforeWrite</event>
+  <handler>CommonModule.ЮИК_ОбщийМодульВызовСервера.ПодпискаНаСобытие_КонтрольСлужебнойНоменклатуры_ПередЗаписьюДокументаЗаказаПоставщику</handler>
+</mdclass:EventSubscription>

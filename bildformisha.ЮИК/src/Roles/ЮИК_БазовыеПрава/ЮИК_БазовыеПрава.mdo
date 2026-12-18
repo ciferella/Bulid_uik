@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="feddcb87-0583-47e8-a2a6-d8efb4924be8">
+  <name>ЮИК_БазовыеПрава</name>
+  <synonym>
+    <key>ru</key>
+    <value>Базовые права (ЮИК)</value>
+  </synonym>
+</mdclass:Role>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="48d1ab7a-4365-40db-bcf2-1ca7b539cd18" extendedConfigurationObject="32397654-efcb-4ed3-ae6b-309c4a503ab6">
+  <producedTypes>
+    <objectType typeId="23b2c3e6-650c-4c31-937c-688db8d9b230" valueTypeId="a413d438-c4a1-4d6a-a221-b6df38204c3d"/>
+    <managerType typeId="2f0a7f61-3790-4b53-ac6c-8a480a7c3806" valueTypeId="22f9ffbc-979a-4414-a820-81900a50e581"/>
+  </producedTypes>
+  <name>ПечатьСчетовНаОплату</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DataProcessorExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <managerModule>Extended</managerModule>
+  </extension>
+  <templates uuid="e745da2a-063b-475f-b070-0f5f4e23978e">
+    <name>ЮИК_ПФ_MXL_СчетНаОплату</name>
+    <synonym>
+      <key>ru</key>
+      <value>Счет на оплату</value>
+    </synonym>
+  </templates>
+</mdclass:DataProcessor>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="1610e3a7-44f9-4583-bfa0-6f96a2bc6bc6" extendedConfigurationObject="b1dfe632-f392-4509-be4f-e18b73ce726b">
+  <producedTypes>
+    <objectType typeId="3cd940bf-c1a9-4968-9f0e-2b56841f68d7" valueTypeId="77765e3f-3912-410f-8112-329c5cc74950"/>
+    <refType typeId="d0e8cf06-5b3d-45d2-87f2-a02b5db16037" valueTypeId="9d61b6c9-1e63-4845-8a23-55ef5e0d138d"/>
+    <selectionType typeId="686a5e7e-c8e8-4f93-b1f1-37339c8d59fa" valueTypeId="f480f601-bd1e-4e8a-8eca-072355ecf245"/>
+    <listType typeId="0ca063ae-6c76-4307-8286-e432af9386f0" valueTypeId="a9aa24fa-373d-42b9-ba9a-b2551e4c3300"/>
+    <managerType typeId="34e8ed2c-61be-4edf-88d8-4033e99f3560" valueTypeId="5a161590-a297-409e-be90-8217abb03beb"/>
+  </producedTypes>
+  <name>ЗаказНаСборку</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <managerModule>Extended</managerModule>
+  </extension>
+</mdclass:Document>

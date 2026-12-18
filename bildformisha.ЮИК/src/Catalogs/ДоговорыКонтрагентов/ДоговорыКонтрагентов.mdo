@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="adab98da-c404-4d7c-a126-1922a62889f1" extendedConfigurationObject="3404cb9a-92ea-42b9-9086-ad481dbc27d7">
+  <producedTypes>
+    <objectType typeId="f83338c8-fcef-4e0d-8fe7-2119199297ae" valueTypeId="7b903b39-2b11-44d3-a769-e55b0f7e66ec"/>
+    <refType typeId="cc10046f-172c-4485-9e52-b5a72528f2e4" valueTypeId="ebd1e6a7-bcf2-45b0-9171-97cb2935b1da"/>
+    <selectionType typeId="3284e142-13e1-4135-a561-ffe382306310" valueTypeId="bc4b527a-31e0-49d7-916b-db4218f02296"/>
+    <listType typeId="2ff47735-4258-41f8-8865-6fc27902bb15" valueTypeId="86df0f95-1a53-4dc1-b0be-0bdae547b871"/>
+    <managerType typeId="ed756dab-7ef7-464c-b61b-cf7a75991ffa" valueTypeId="a0583bef-d459-4d77-8036-46679e674c5a"/>
+  </producedTypes>
+  <name>ДоговорыКонтрагентов</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <attributes uuid="70aacffb-5a0a-4142-a220-aca27b5e8875">
+    <name>ЮИК_НомерИзмененВручную</name>
+    <synonym>
+      <key>ru</key>
+      <value>ЮИК номер изменен вручную</value>
+    </synonym>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <synonym>Extended</synonym>
+      <choiceForm>Extended</choiceForm>
+    </extension>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="db7e81f3-4d2e-4709-b326-9ebf61fb2b8b">
+    <name>ЮИК_НаименованиеДляПечатиИзмененоВручную</name>
+    <synonym>
+      <key>ru</key>
+      <value>ЮИК наименование для печати изменено вручную</value>
+    </synonym>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <synonym>Extended</synonym>
+      <choiceForm>Extended</choiceForm>
+    </extension>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="6e9a72b2-b4b5-40f1-b7e8-8c47546cb65f" extendedConfigurationObject="40b52a5b-1845-4d3e-a33e-3888d0dec1ab">
+    <name>ФормаЭлемента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Catalog>

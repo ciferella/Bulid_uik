@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="4def7ce3-aafa-410d-9433-eacc323bc715" extendedConfigurationObject="1d872480-3708-40b4-a95b-7cfb925651c4">
+  <producedTypes>
+    <refType typeId="31bd2526-40ae-4497-9196-bd22f4d5cdaa" valueTypeId="847e589e-c9f9-4e26-9220-61ba87cbe4c2"/>
+    <listType typeId="14a27e35-67f7-4dff-bcc9-4ca5d419aa70" valueTypeId="6b4292ff-84ad-41d4-8a96-97d3d6cf994a"/>
+    <managerType typeId="f9af9075-36be-4b84-a508-c508d8b0945d" valueTypeId="6470936e-64e9-4751-a5da-43bb123cd2a6"/>
+  </producedTypes>
+  <name>ТипыОбъектовРасчетов</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="38b56be7-6b84-446f-bb6a-d13c1473f776" extendedConfigurationObject="4cdbd486-f758-488a-b9a0-f1200452eb78">
+    <name>Накладная</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="341fb007-ca44-411f-afae-7b46a1347d69" extendedConfigurationObject="712b8270-4c31-4a18-91c1-25ff0c8beb21">
+    <name>Договор</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="42a6ce65-dda5-436a-b393-4f8c70964ab9" extendedConfigurationObject="89bfc85c-a7ab-4dff-83b5-e2fc45c496af">
+    <name>Заказ</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="16baec61-4eb8-4742-9f3b-41741e22f727" extendedConfigurationObject="fbc1ae12-6034-493e-bd59-5850f432ea2f">
+    <name>ПлатежВозврат</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

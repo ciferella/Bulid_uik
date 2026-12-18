@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="dd0be6a2-fd9d-408e-9b22-8b6e8e41a3c6" extendedConfigurationObject="1ce49200-30ea-44d6-97f7-390bc2c5dee9">
+  <producedTypes>
+    <objectType typeId="80269a6a-7a63-4b76-bc42-b2f2623746b8" valueTypeId="ed763964-c51d-457f-bc4e-1dfe982f6c85"/>
+    <refType typeId="a26b2b79-15b5-4d85-acd7-00ac395c13a4" valueTypeId="0a534a51-8823-4cc8-8507-4b8ac33dce99"/>
+    <selectionType typeId="dc2ff576-eb86-4df2-8b14-76e1868361c1" valueTypeId="b17124e0-9201-48b2-a1dc-d74f817ecb79"/>
+    <listType typeId="1765be4f-672e-4e50-a7ed-fca89750500f" valueTypeId="c24bc5f2-7c0c-4446-90bf-b5d29458c633"/>
+    <managerType typeId="96482bf6-1d2d-400f-957c-258a911b7418" valueTypeId="1380780e-2aab-4853-8aa3-a3ec6cca35c1"/>
+  </producedTypes>
+  <name>ВариантыКомплектацииНоменклатуры</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

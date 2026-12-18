@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ce34a5ac-6d3e-445a-a38f-9b21e233224a">
+  <name>ЮИК_ИзменениеКорректировкиЗадолженностиПоАктамОРасхожденияхПослеПриемки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Изменение корректировки задолженности по актам о расхождениях (ЮИК)</value>
+  </synonym>
+</mdclass:Role>

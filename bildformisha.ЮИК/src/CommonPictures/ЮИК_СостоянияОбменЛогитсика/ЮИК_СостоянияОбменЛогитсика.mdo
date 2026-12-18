@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4d3b4b46-a203-48b3-9837-968740772cb9">
+  <name>ЮИК_СостоянияОбменЛогитсика</name>
+  <synonym>
+    <key>ru</key>
+    <value>Состояния обмен 1С:Логитсика</value>
+  </synonym>
+</mdclass:CommonPicture>

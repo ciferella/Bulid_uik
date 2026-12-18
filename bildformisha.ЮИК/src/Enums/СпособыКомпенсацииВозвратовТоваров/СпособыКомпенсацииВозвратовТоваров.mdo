@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="5f2f739e-375f-4716-a1d2-b30cab8eec00" extendedConfigurationObject="6c806002-279d-4494-b25f-28fe494fd1c3">
+  <producedTypes>
+    <refType typeId="51bdb882-5ac1-4190-b8c6-558154f9317b" valueTypeId="37e50a1f-4d0d-4da3-8b28-bee4ce9ae2ae"/>
+    <listType typeId="aefc1aa9-cfeb-4707-a178-9b1be5c8a710" valueTypeId="d3ec1837-7de0-42dc-9318-088cdead6746"/>
+    <managerType typeId="1111db17-f3b4-49d3-a686-ad1937c987b0" valueTypeId="80ebf803-f53a-453f-935a-a395b3a67232"/>
+  </producedTypes>
+  <name>СпособыКомпенсацииВозвратовТоваров</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="b5580ae8-f177-47e8-a9db-04525b5ea147" extendedConfigurationObject="d4d74101-133f-467f-8b69-461a24368b2f">
+    <name>ОставитьВКачествеАванса</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="837de12e-1e18-491f-8f93-fbdbfd704842" extendedConfigurationObject="90e43115-b99a-4223-b381-649b6f1e34fa">
+    <name>ВернутьДенежныеСредства</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

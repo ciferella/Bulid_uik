@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e16428fb-8d96-4e82-b6f9-7648160aa278">
+  <name>ЮИК_ОбменЛогистикаКлиентСервер</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обмен логистика клиент сервер</value>
+  </synonym>
+  <clientManagedApplication>true</clientManagedApplication>
+  <server>true</server>
+</mdclass:CommonModule>

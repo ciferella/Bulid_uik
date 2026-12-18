@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8aa01b59-d21c-423a-a0e6-22b80c4ce75b">
+  <name>ЮИК_ПросмотрОтчетаКонтрольСогласованияОбъемовЗакупки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Просмотр отчета &quot;Контроль согласования объемов закупки&quot; (ЮИК)</value>
+  </synonym>
+</mdclass:Role>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="67c529f1-2ad9-443a-98e6-d0cb1990121d" extendedConfigurationObject="0026ae83-2895-428e-ac15-82af36e86bb9">
+  <producedTypes>
+    <objectType typeId="3965241a-8a0f-499d-a155-1175b80d4954" valueTypeId="9efca2e9-045d-447d-aac2-d7bd91c3d98b"/>
+    <refType typeId="6a02f9b3-0b80-425f-82ce-18f197ccd22f" valueTypeId="c1261b41-676a-43a9-af32-56234f72403c"/>
+    <selectionType typeId="be5331fe-3705-4ea1-b317-b1a76306749e" valueTypeId="df2f0f17-c19c-4138-89ac-8c61b01c6d42"/>
+    <listType typeId="310923f8-89f1-45b7-8811-6ca703ce4fee" valueTypeId="8c359b2b-1468-4fdf-bdc2-3aa141941f3c"/>
+    <managerType typeId="90bf8e44-95ec-419b-b5bb-53c72a740544" valueTypeId="75339d37-5021-4132-90c9-2532cbf6b93f"/>
+  </producedTypes>
+  <name>ПриобретениеУслугПрочихАктивов</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <managerModule>Extended</managerModule>
+  </extension>
+</mdclass:Document>

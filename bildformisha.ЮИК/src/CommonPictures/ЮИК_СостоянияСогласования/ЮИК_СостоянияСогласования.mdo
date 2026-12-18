@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b228e0b3-a891-448a-b64e-537fad50d11e">
+  <name>ЮИК_СостоянияСогласования</name>
+  <synonym>
+    <key>ru</key>
+    <value>Состояния согласования</value>
+  </synonym>
+</mdclass:CommonPicture>

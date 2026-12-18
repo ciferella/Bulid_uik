@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="7f6d506e-8eac-4dc5-a35a-fe603786c04e" extendedConfigurationObject="d371a3f9-8a6a-4f41-8820-d9a12b2d57af">
+  <producedTypes>
+    <objectType typeId="573ae1ad-8187-4e0c-9a86-ada6b17289db" valueTypeId="86334a5a-dc18-4fd3-88a2-39dd873aef00"/>
+    <refType typeId="55c89765-7b5e-4060-9927-26e71c6f164c" valueTypeId="0f2aaa42-df3f-4c67-a980-e9dda276396f"/>
+    <selectionType typeId="a87c5220-8244-487e-ba98-073c7d6333bf" valueTypeId="8efd82b3-cce1-43dc-bad5-bffe1fce166a"/>
+    <listType typeId="7c12d8a3-ec8b-44fa-a75b-eb410c90e836" valueTypeId="a1314766-2f2c-46cc-bc4b-428e8ea4be6c"/>
+    <managerType typeId="466b713b-2fe1-410b-aa29-c78dd7cac0dd" valueTypeId="25476578-0626-44f1-b7e2-769f67fa4355"/>
+  </producedTypes>
+  <name>ЗаданиеНаПеревозку</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Document>

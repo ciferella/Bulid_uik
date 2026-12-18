@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:XDTOPackage xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a60c59b7-2a01-48f7-94f4-55a0a09a471e">
+  <name>ЮИК_EnterpriseData_1_19_1</name>
+  <synonym>
+    <key>ru</key>
+    <value>Enterprise data 1.19.1 (Расширение ЮИК)</value>
+  </synonym>
+  <namespace>http://uik.su/bild/EnterpriseData/1.19</namespace>
+</mdclass:XDTOPackage>

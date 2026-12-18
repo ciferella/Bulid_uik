@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d6d96fff-10ad-4063-b5ba-8d8575bf9b7f">
+  <name>ЮИК_ОбработкаУдаленияПроведения_Документы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обработка удаления проведения документы (ЮИК)</value>
+  </synonym>
+  <source>
+    <types>DocumentObject</types>
+  </source>
+  <event>UndoPosting</event>
+  <handler>CommonModule.ЮИК_ОбщийМодульВызовСервера.ПодпискаНаСобытие_ОбработкаУдаленияПроведения_Документы</handler>
+</mdclass:EventSubscription>

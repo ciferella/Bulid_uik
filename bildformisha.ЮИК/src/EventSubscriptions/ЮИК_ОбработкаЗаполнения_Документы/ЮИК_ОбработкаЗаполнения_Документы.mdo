@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="26bfab6e-5a17-41cb-b744-a73bfd1424aa">
+  <name>ЮИК_ОбработкаЗаполнения_Документы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обработка заполнения документы</value>
+  </synonym>
+  <source>
+    <types>DocumentObject</types>
+  </source>
+  <event>Filling</event>
+  <handler>CommonModule.ЮИК_ОбщийМодульВызовСервера.ПодпискаНаСобытие_ОбработкаЗаполнения_Документы</handler>
+</mdclass:EventSubscription>

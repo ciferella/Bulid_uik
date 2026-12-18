@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="0c089098-d5de-41d2-a24a-18ed80e5cf05" extendedConfigurationObject="c575d9da-eb4a-43f4-8920-bfce1b06f482">
+  <producedTypes>
+    <objectType typeId="c0ed0900-e9fc-495c-a6ae-2b9d2bdf9cd5" valueTypeId="596bf1c6-0f4f-401b-a139-19dccd43fd32"/>
+    <managerType typeId="53be19ae-4b93-442b-ab09-15556efde378" valueTypeId="c15883ee-963c-4e29-a665-b3b1c4beef38"/>
+  </producedTypes>
+  <name>ДвиженияАктивовПассивов</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DataProcessorExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <managerModule>Extended</managerModule>
+  </extension>
+</mdclass:DataProcessor>

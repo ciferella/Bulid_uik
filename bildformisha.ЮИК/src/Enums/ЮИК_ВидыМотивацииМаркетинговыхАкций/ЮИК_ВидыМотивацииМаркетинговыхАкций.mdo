@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="cb8305a2-c2f9-417c-8468-ba03d67ef576">
+  <producedTypes>
+    <refType typeId="496265a4-60c0-447a-bcc1-197b619fcb01" valueTypeId="e9772e79-4def-4df8-9a50-efd16f85d0f8"/>
+    <listType typeId="31879e6e-24e8-4df0-85c8-d9b890abbab2" valueTypeId="215da687-3e57-4817-ac66-6de5fd2eabc4"/>
+    <managerType typeId="adb1bc10-1c5c-4070-9d71-dd4ccd32e709" valueTypeId="5b42717f-2a6f-4211-a2e9-66b17c5207c0"/>
+  </producedTypes>
+  <name>ЮИК_ВидыМотивацииМаркетинговыхАкций</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды мотивации маркетинговых акций</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="76136d71-6b3e-4086-95ce-e4b1a064bb28">
+    <name>Процент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Процент</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="da34cea5-e4d5-411e-a28a-e0bb106fd6d9">
+    <name>Сумма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

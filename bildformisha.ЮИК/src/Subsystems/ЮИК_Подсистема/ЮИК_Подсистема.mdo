@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="27c26f7d-cbc3-4a09-9551-a743ecc919d7">
+  <name>ЮИК_Подсистема</name>
+  <synonym>
+    <key>ru</key>
+    <value>Дополнительные возможности</value>
+  </synonym>
+  <comment>Подсистема ООО &quot;ЮИК&quot;</comment>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <picture xsi:type="core:PictureRef">
+    <picture>CommonPicture.ЮИК_Логотип</picture>
+  </picture>
+  <content>CommonPicture.ЮИК_Логотип</content>
+  <content>Enum.ЮИК_СтатусыСогласованияОбъемовЗакупки</content>
+  <subsystems>БухгалтерскоеНаименование</subsystems>
+  <subsystems>Закупки</subsystems>
+  <subsystems>Маркетинг</subsystems>
+  <subsystems>НастройкиПрограммы</subsystems>
+  <subsystems>ОбменДанными</subsystems>
+  <subsystems>Обязательства</subsystems>
+</mdclass:Subsystem>

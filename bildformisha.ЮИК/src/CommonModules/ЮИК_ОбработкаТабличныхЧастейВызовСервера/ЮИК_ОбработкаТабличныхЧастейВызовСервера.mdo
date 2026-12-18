@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="db367247-8e3a-45be-8af8-aac81e2a4bb8">
+  <name>ЮИК_ОбработкаТабличныхЧастейВызовСервера</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обработка табличных частей вызов сервера © ООО &quot;ЮИК&quot;</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <serverCall>true</serverCall>
+</mdclass:CommonModule>

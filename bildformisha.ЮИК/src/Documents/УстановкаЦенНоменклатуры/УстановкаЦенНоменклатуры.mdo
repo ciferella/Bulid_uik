@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="4cc3e7b8-c9cb-46a0-9eca-94fcdab64b52" extendedConfigurationObject="d69e99a6-b6b4-4e1c-95d1-d7997206773c">
+  <producedTypes>
+    <objectType typeId="79476bfd-d183-4455-bddd-59ae8a661398" valueTypeId="bc55d568-ab2d-411b-ae46-5144cb4bb62a"/>
+    <refType typeId="46f50c39-5e78-418c-bdfb-82e8310cff8e" valueTypeId="5856f98c-0fa0-4d71-9f31-a57d4c4e9956"/>
+    <selectionType typeId="d8ab006a-ad2e-4cc9-8321-17850665706f" valueTypeId="daa16260-5c58-4f71-ba02-06227f570cc4"/>
+    <listType typeId="5f780e59-70dc-4c0f-a335-3fe1d72420cc" valueTypeId="b193e8ee-7c7e-4ebe-87c5-94223686cfc6"/>
+    <managerType typeId="8f997d00-6f93-4426-99ac-1d7d1ec61399" valueTypeId="a6eac339-2cbd-4ec7-8879-97d5b5a47baa"/>
+  </producedTypes>
+  <name>УстановкаЦенНоменклатуры</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <managerModule>Extended</managerModule>
+  </extension>
+  <forms uuid="e81c82e3-4969-47b8-b455-c330f18e0031" extendedConfigurationObject="f9632d3f-3bfb-4f5b-a8b1-eed9b8f4ac3a">
+    <name>ФормаДокумента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+  <forms uuid="f8afd35b-4167-4403-80cb-0c5ee47f30dc" extendedConfigurationObject="8ac29ac8-ed24-4a5d-ba56-d5ddcf92cf86">
+    <name>ФормаВыбораПараметровРасчета</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+  <forms uuid="929f0b77-6ce8-45d6-8c37-968521e9d04e" extendedConfigurationObject="c9e12282-fac9-4f95-8fbb-7f8613807aea">
+    <name>ФормаИзмененияЦенНовыйВариант</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+  <templates uuid="a58e924a-1419-4aec-a47f-581763c76c68">
+    <name>ПФ_MXL_НакладнаяНаСогласование</name>
+    <synonym>
+      <key>ru</key>
+      <value>Установка цен номенклатуры</value>
+    </synonym>
+  </templates>
+</mdclass:Document>
